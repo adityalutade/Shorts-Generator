@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/pipeline_v4_3d/audio/clips/line_08_chai.wav",
+    "duration": 0.95
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.04, "value": "B" },
+    { "start": 0.04, "end": 0.08, "value": "A" },
+    { "start": 0.08, "end": 0.22, "value": "E" },
+    { "start": 0.22, "end": 0.31, "value": "C" },
+    { "start": 0.31, "end": 0.35, "value": "A" },
+    { "start": 0.35, "end": 0.43, "value": "C" },
+    { "start": 0.43, "end": 0.51, "value": "A" },
+    { "start": 0.51, "end": 0.70, "value": "E" },
+    { "start": 0.70, "end": 0.84, "value": "C" },
+    { "start": 0.84, "end": 0.94, "value": "A" },
+    { "start": 0.94, "end": 0.95, "value": "X" }
+  ]
+}

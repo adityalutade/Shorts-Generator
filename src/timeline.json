@@ -1,0 +1,1563 @@
+{
+  "version": 4,
+  "provider": "gemini",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_duration": 41.77,
+  "total_frames": 1253,
+  "characters": {
+    "chai": {
+      "name": "CHAI",
+      "color": "#F59E0B",
+      "bg": "rgba(120, 53, 15, 0.90)",
+      "gemini_voice": "Algenib",
+      "elevenlabs_voice_id": "pNInz6obpgDQGcFmaJgB",
+      "sarvam_speaker": "abhilash",
+      "acting_prompt": "Cocky, amused, street-smart Mumbai/Delhi bouncer energy, slight smirk in voice, punchy delivery"
+    },
+    "iron": {
+      "name": "IRON",
+      "color": "#38BDF8",
+      "bg": "rgba(12, 74, 110, 0.90)",
+      "gemini_voice": "Puck",
+      "elevenlabs_voice_id": "TxGEqnHWrfWFTfGW9XjX",
+      "sarvam_speaker": "karun",
+      "acting_prompt": "Stressed, fast-talking, slightly panicked, high-energy cartoon superhero"
+    },
+    "nimbu": {
+      "name": "NIMBU",
+      "color": "#FFD43B",
+      "bg": "rgba(113, 63, 18, 0.90)",
+      "gemini_voice": "Zephyr",
+      "elevenlabs_voice_id": "21m00Tcm4TlvDq8ikWAM",
+      "sarvam_speaker": "anushka",
+      "acting_prompt": "Bright, energetic, playful female sidekick, heroic and upbeat"
+    }
+  },
+  "beats": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.7649
+    },
+    {
+      "id": 2,
+      "start": 4.7649,
+      "end": 14.257
+    },
+    {
+      "id": 3,
+      "start": 14.257,
+      "end": 24.3289
+    },
+    {
+      "id": 4,
+      "start": 24.3289,
+      "end": 33.8714
+    },
+    {
+      "id": 5,
+      "start": 33.8714,
+      "end": 41.77
+    }
+  ],
+  "vo_segments": [
+    {
+      "idx": 0,
+      "line_id": "line_00_chai",
+      "beat": 1,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_00_chai.wav",
+      "start": 0.22,
+      "end": 1.0409,
+      "duration": 0.8209,
+      "caption_text": "Oye Iron!"
+    },
+    {
+      "idx": 1,
+      "line_id": "line_01_chai",
+      "beat": 1,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_01_chai.wav",
+      "start": 1.1409,
+      "end": 2.098,
+      "duration": 0.9571,
+      "caption_text": "Kahan ghusa ja raha hai?"
+    },
+    {
+      "idx": 2,
+      "line_id": "line_02_iron",
+      "beat": 1,
+      "char": "iron",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_02_iron.wav",
+      "start": 2.218,
+      "end": 2.9978,
+      "duration": 0.7797,
+      "caption_text": "Bhai side hat,"
+    },
+    {
+      "idx": 3,
+      "line_id": "line_03_iron",
+      "beat": 1,
+      "char": "iron",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_03_iron.wav",
+      "start": 3.0978,
+      "end": 4.7649,
+      "duration": 1.6672,
+      "caption_text": "body ko energy aur oxygen deni hai!"
+    },
+    {
+      "idx": 4,
+      "line_id": "line_04_chai",
+      "beat": 2,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_04_chai.wav",
+      "start": 4.9149,
+      "end": 7.1845,
+      "duration": 2.2696,
+      "caption_text": "Khane ke turant baad mujhe piya gaya hai!"
+    },
+    {
+      "idx": 5,
+      "line_id": "line_05_chai",
+      "beat": 2,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_05_chai.wav",
+      "start": 7.2845,
+      "end": 10.7183,
+      "duration": 3.4337,
+      "caption_text": "Mere Tannins tujhe yahin lock kar denge."
+    },
+    {
+      "idx": 6,
+      "line_id": "line_06_iron",
+      "beat": 2,
+      "char": "iron",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_06_iron.wav",
+      "start": 10.8383,
+      "end": 13.0165,
+      "duration": 2.1783,
+      "caption_text": "Tu mera absorption 60% tak kam kar deta hai, bhai!"
+    },
+    {
+      "idx": 7,
+      "line_id": "line_07_iron",
+      "beat": 2,
+      "char": "iron",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_07_iron.wav",
+      "start": 13.1165,
+      "end": 14.257,
+      "duration": 1.1405,
+      "caption_text": "Insaan ko thakaan hogi!"
+    },
+    {
+      "idx": 8,
+      "line_id": "line_08_chai",
+      "beat": 3,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_08_chai.wav",
+      "start": 14.407,
+      "end": 15.3608,
+      "duration": 0.9538,
+      "caption_text": "Not my problem!"
+    },
+    {
+      "idx": 9,
+      "line_id": "line_09_chai",
+      "beat": 3,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_09_chai.wav",
+      "start": 15.4608,
+      "end": 18.9938,
+      "duration": 3.533,
+      "caption_text": "Main dal, palak aur roti wale non-heme iron se chipak jaata hoon."
+    },
+    {
+      "idx": 10,
+      "line_id": "line_10_chai",
+      "beat": 3,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_10_chai.wav",
+      "start": 19.0938,
+      "end": 21.0418,
+      "duration": 1.948,
+      "caption_text": "Body tujhe absorb hi nahi kar paati!"
+    },
+    {
+      "idx": 11,
+      "line_id": "line_11_iron",
+      "beat": 3,
+      "char": "iron",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_11_iron.wav",
+      "start": 21.1618,
+      "end": 24.3289,
+      "duration": 3.1671,
+      "caption_text": "Tabhi toh itna healthy khane ke baad bhi logo ka hemoglobin low rehta hai!"
+    },
+    {
+      "idx": 12,
+      "line_id": "line_12_nimbu",
+      "beat": 4,
+      "char": "nimbu",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_12_nimbu.wav",
+      "start": 24.4789,
+      "end": 25.9418,
+      "duration": 1.4629,
+      "caption_text": "Tension mat le Iron!"
+    },
+    {
+      "idx": 13,
+      "line_id": "line_13_nimbu",
+      "beat": 4,
+      "char": "nimbu",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_13_nimbu.wav",
+      "start": 26.0418,
+      "end": 30.6235,
+      "duration": 4.5817,
+      "caption_text": "Khane mein thoda Vitamin C ho, toh main tera VIP entry pass banwa dungi."
+    },
+    {
+      "idx": 14,
+      "line_id": "line_14_iron",
+      "beat": 4,
+      "char": "iron",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_14_iron.wav",
+      "start": 30.7435,
+      "end": 33.8714,
+      "duration": 3.1279,
+      "caption_text": "Aur Chai bhai, tu bas khane ke 1 ghante baad aaya kar!"
+    },
+    {
+      "idx": 15,
+      "line_id": "line_15_chai",
+      "beat": 5,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_15_chai.wav",
+      "start": 34.0114,
+      "end": 34.9792,
+      "duration": 0.9678,
+      "caption_text": "Deal done!"
+    },
+    {
+      "idx": 16,
+      "line_id": "line_16_chai",
+      "beat": 5,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_16_chai.wav",
+      "start": 35.0792,
+      "end": 37.0432,
+      "duration": 1.964,
+      "caption_text": "1 ghante baad milte hain\u2026"
+    },
+    {
+      "idx": 17,
+      "line_id": "line_17_chai",
+      "beat": 5,
+      "char": "chai",
+      "wav": "/home/antigravity/pipeline_v4_3d/audio/clips/line_17_chai.wav",
+      "start": 37.1432,
+      "end": 41.0728,
+      "duration": 3.9296,
+      "caption_text": "par tab tak ye video us dost ko bhej do jo khane ke saath hi chai peeta hai!"
+    }
+  ],
+  "speaker_windows": [
+    {
+      "char": "chai",
+      "start": 0.22,
+      "end": 1.0409,
+      "beat": 1
+    },
+    {
+      "char": "chai",
+      "start": 1.1409,
+      "end": 2.098,
+      "beat": 1
+    },
+    {
+      "char": "iron",
+      "start": 2.218,
+      "end": 2.9978,
+      "beat": 1
+    },
+    {
+      "char": "iron",
+      "start": 3.0978,
+      "end": 4.7649,
+      "beat": 1
+    },
+    {
+      "char": "chai",
+      "start": 4.9149,
+      "end": 7.1845,
+      "beat": 2
+    },
+    {
+      "char": "chai",
+      "start": 7.2845,
+      "end": 10.7183,
+      "beat": 2
+    },
+    {
+      "char": "iron",
+      "start": 10.8383,
+      "end": 13.0165,
+      "beat": 2
+    },
+    {
+      "char": "iron",
+      "start": 13.1165,
+      "end": 14.257,
+      "beat": 2
+    },
+    {
+      "char": "chai",
+      "start": 14.407,
+      "end": 15.3608,
+      "beat": 3
+    },
+    {
+      "char": "chai",
+      "start": 15.4608,
+      "end": 18.9938,
+      "beat": 3
+    },
+    {
+      "char": "chai",
+      "start": 19.0938,
+      "end": 21.0418,
+      "beat": 3
+    },
+    {
+      "char": "iron",
+      "start": 21.1618,
+      "end": 24.3289,
+      "beat": 3
+    },
+    {
+      "char": "nimbu",
+      "start": 24.4789,
+      "end": 25.9418,
+      "beat": 4
+    },
+    {
+      "char": "nimbu",
+      "start": 26.0418,
+      "end": 30.6235,
+      "beat": 4
+    },
+    {
+      "char": "iron",
+      "start": 30.7435,
+      "end": 33.8714,
+      "beat": 4
+    },
+    {
+      "char": "chai",
+      "start": 34.0114,
+      "end": 34.9792,
+      "beat": 5
+    },
+    {
+      "char": "chai",
+      "start": 35.0792,
+      "end": 37.0432,
+      "beat": 5
+    },
+    {
+      "char": "chai",
+      "start": 37.1432,
+      "end": 41.0728,
+      "beat": 5
+    }
+  ],
+  "captions": [
+    {
+      "char": "chai",
+      "start": 0.22,
+      "end": 1.1259,
+      "words": [
+        {
+          "text": "Oye",
+          "start": 0.22,
+          "end": 0.5718,
+          "color": null
+        },
+        {
+          "text": "Iron!",
+          "start": 0.5718,
+          "end": 1.0409,
+          "color": "#38BDF8"
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 1.1409,
+      "end": 1.7304,
+      "words": [
+        {
+          "text": "Kahan",
+          "start": 1.1409,
+          "end": 1.3928,
+          "color": null
+        },
+        {
+          "text": "ghusa",
+          "start": 1.3928,
+          "end": 1.6447,
+          "color": null
+        },
+        {
+          "text": "ja",
+          "start": 1.6447,
+          "end": 1.7454,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 1.7454,
+      "end": 2.203,
+      "words": [
+        {
+          "text": "raha",
+          "start": 1.7454,
+          "end": 1.9469,
+          "color": null
+        },
+        {
+          "text": "hai?",
+          "start": 1.9469,
+          "end": 2.098,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 2.218,
+      "end": 3.0828,
+      "words": [
+        {
+          "text": "Bhai",
+          "start": 2.218,
+          "end": 2.5016,
+          "color": null
+        },
+        {
+          "text": "side",
+          "start": 2.5016,
+          "end": 2.7851,
+          "color": null
+        },
+        {
+          "text": "hat,",
+          "start": 2.7851,
+          "end": 2.9978,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 3.0978,
+      "end": 3.7973,
+      "words": [
+        {
+          "text": "body",
+          "start": 3.0978,
+          "end": 3.3359,
+          "color": null
+        },
+        {
+          "text": "ko",
+          "start": 3.3359,
+          "end": 3.455,
+          "color": null
+        },
+        {
+          "text": "energy",
+          "start": 3.455,
+          "end": 3.8123,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 3.8123,
+      "end": 4.5713,
+      "words": [
+        {
+          "text": "aur",
+          "start": 3.8123,
+          "end": 3.9909,
+          "color": null
+        },
+        {
+          "text": "oxygen",
+          "start": 3.9909,
+          "end": 4.3481,
+          "color": "#38BDF8"
+        },
+        {
+          "text": "deni",
+          "start": 4.3481,
+          "end": 4.5863,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 4.5863,
+      "end": 4.8849,
+      "words": [
+        {
+          "text": "hai!",
+          "start": 4.5863,
+          "end": 4.7649,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 4.9149,
+      "end": 5.794,
+      "words": [
+        {
+          "text": "Khane",
+          "start": 4.9149,
+          "end": 5.2588,
+          "color": null
+        },
+        {
+          "text": "ke",
+          "start": 5.2588,
+          "end": 5.3963,
+          "color": null
+        },
+        {
+          "text": "turant",
+          "start": 5.3963,
+          "end": 5.809,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 5.809,
+      "end": 6.6881,
+      "words": [
+        {
+          "text": "baad",
+          "start": 5.809,
+          "end": 6.0841,
+          "color": null
+        },
+        {
+          "text": "mujhe",
+          "start": 6.0841,
+          "end": 6.428,
+          "color": null
+        },
+        {
+          "text": "piya",
+          "start": 6.428,
+          "end": 6.7031,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 6.7031,
+      "end": 7.2695,
+      "words": [
+        {
+          "text": "gaya",
+          "start": 6.7031,
+          "end": 6.9782,
+          "color": null
+        },
+        {
+          "text": "hai!",
+          "start": 6.9782,
+          "end": 7.1845,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 7.2845,
+      "end": 8.9343,
+      "words": [
+        {
+          "text": "Mere",
+          "start": 7.2845,
+          "end": 7.7007,
+          "color": null
+        },
+        {
+          "text": "Tannins",
+          "start": 7.7007,
+          "end": 8.4291,
+          "color": "#FF7A18"
+        },
+        {
+          "text": "tujhe",
+          "start": 8.4291,
+          "end": 8.9493,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 8.9493,
+      "end": 10.183,
+      "words": [
+        {
+          "text": "yahin",
+          "start": 8.9493,
+          "end": 9.4696,
+          "color": null
+        },
+        {
+          "text": "lock",
+          "start": 9.4696,
+          "end": 9.8858,
+          "color": "#EF4444"
+        },
+        {
+          "text": "kar",
+          "start": 9.8858,
+          "end": 10.198,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 10.198,
+      "end": 10.8233,
+      "words": [
+        {
+          "text": "denge.",
+          "start": 10.198,
+          "end": 10.7182,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 10.8383,
+      "end": 11.7404,
+      "words": [
+        {
+          "text": "Tu",
+          "start": 10.8383,
+          "end": 10.9529,
+          "color": null
+        },
+        {
+          "text": "mera",
+          "start": 10.9529,
+          "end": 11.1822,
+          "color": null
+        },
+        {
+          "text": "absorption",
+          "start": 11.1822,
+          "end": 11.7554,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 11.7554,
+      "end": 12.199,
+      "words": [
+        {
+          "text": "60%",
+          "start": 11.7554,
+          "end": 11.8701,
+          "color": "#EF4444"
+        },
+        {
+          "text": "tak",
+          "start": 11.8701,
+          "end": 12.042,
+          "color": null
+        },
+        {
+          "text": "kam",
+          "start": 12.042,
+          "end": 12.214,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 12.214,
+      "end": 12.7722,
+      "words": [
+        {
+          "text": "kar",
+          "start": 12.214,
+          "end": 12.386,
+          "color": null
+        },
+        {
+          "text": "deta",
+          "start": 12.386,
+          "end": 12.6153,
+          "color": null
+        },
+        {
+          "text": "hai,",
+          "start": 12.6153,
+          "end": 12.7872,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 12.7872,
+      "end": 13.1015,
+      "words": [
+        {
+          "text": "bhai!",
+          "start": 12.7872,
+          "end": 13.0165,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 13.1165,
+      "end": 14.0019,
+      "words": [
+        {
+          "text": "Insaan",
+          "start": 13.1165,
+          "end": 13.4767,
+          "color": null
+        },
+        {
+          "text": "ko",
+          "start": 13.4767,
+          "end": 13.5967,
+          "color": null
+        },
+        {
+          "text": "thakaan",
+          "start": 13.5967,
+          "end": 14.0169,
+          "color": "#EF4444"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 14.0169,
+      "end": 14.377,
+      "words": [
+        {
+          "text": "hogi!",
+          "start": 14.0169,
+          "end": 14.257,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 14.407,
+      "end": 15.4458,
+      "words": [
+        {
+          "text": "Not",
+          "start": 14.407,
+          "end": 14.6454,
+          "color": null
+        },
+        {
+          "text": "my",
+          "start": 14.6454,
+          "end": 14.8044,
+          "color": null
+        },
+        {
+          "text": "problem!",
+          "start": 14.8044,
+          "end": 15.3608,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 15.4608,
+      "end": 16.2771,
+      "words": [
+        {
+          "text": "Main",
+          "start": 15.4608,
+          "end": 15.7379,
+          "color": null
+        },
+        {
+          "text": "dal,",
+          "start": 15.7379,
+          "end": 15.9457,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "palak",
+          "start": 15.9457,
+          "end": 16.2921,
+          "color": "#22C55E"
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 16.2921,
+      "end": 17.0391,
+      "words": [
+        {
+          "text": "aur",
+          "start": 16.2921,
+          "end": 16.4999,
+          "color": null
+        },
+        {
+          "text": "roti",
+          "start": 16.4999,
+          "end": 16.777,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "wale",
+          "start": 16.777,
+          "end": 17.0541,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 17.0541,
+      "end": 17.9397,
+      "words": [
+        {
+          "text": "non-heme",
+          "start": 17.0541,
+          "end": 17.539,
+          "color": "#38BDF8"
+        },
+        {
+          "text": "iron",
+          "start": 17.539,
+          "end": 17.8161,
+          "color": "#38BDF8"
+        },
+        {
+          "text": "se",
+          "start": 17.8161,
+          "end": 17.9547,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 17.9547,
+      "end": 19.0788,
+      "words": [
+        {
+          "text": "chipak",
+          "start": 17.9547,
+          "end": 18.3703,
+          "color": "#F59E0B"
+        },
+        {
+          "text": "jaata",
+          "start": 18.3703,
+          "end": 18.7167,
+          "color": null
+        },
+        {
+          "text": "hoon.",
+          "start": 18.7167,
+          "end": 18.9938,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 19.0938,
+      "end": 20.0864,
+      "words": [
+        {
+          "text": "Body",
+          "start": 19.0938,
+          "end": 19.3625,
+          "color": null
+        },
+        {
+          "text": "tujhe",
+          "start": 19.3625,
+          "end": 19.6984,
+          "color": null
+        },
+        {
+          "text": "absorb",
+          "start": 19.6984,
+          "end": 20.1014,
+          "color": "#EF4444"
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 20.1014,
+      "end": 20.691,
+      "words": [
+        {
+          "text": "hi",
+          "start": 20.1014,
+          "end": 20.2357,
+          "color": null
+        },
+        {
+          "text": "nahi",
+          "start": 20.2357,
+          "end": 20.5044,
+          "color": null
+        },
+        {
+          "text": "kar",
+          "start": 20.5044,
+          "end": 20.706,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 20.706,
+      "end": 21.1468,
+      "words": [
+        {
+          "text": "paati!",
+          "start": 20.706,
+          "end": 21.0418,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 21.1618,
+      "end": 21.7803,
+      "words": [
+        {
+          "text": "Tabhi",
+          "start": 21.1618,
+          "end": 21.4258,
+          "color": null
+        },
+        {
+          "text": "toh",
+          "start": 21.4258,
+          "end": 21.5841,
+          "color": null
+        },
+        {
+          "text": "itna",
+          "start": 21.5841,
+          "end": 21.7953,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 21.7953,
+      "end": 22.5192,
+      "words": [
+        {
+          "text": "healthy",
+          "start": 21.7953,
+          "end": 22.1647,
+          "color": null
+        },
+        {
+          "text": "khane",
+          "start": 22.1647,
+          "end": 22.4287,
+          "color": null
+        },
+        {
+          "text": "ke",
+          "start": 22.4287,
+          "end": 22.5342,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 22.5342,
+      "end": 23.0999,
+      "words": [
+        {
+          "text": "baad",
+          "start": 22.5342,
+          "end": 22.7454,
+          "color": null
+        },
+        {
+          "text": "bhi",
+          "start": 22.7454,
+          "end": 22.9037,
+          "color": null
+        },
+        {
+          "text": "logo",
+          "start": 22.9037,
+          "end": 23.1149,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 23.1149,
+      "end": 23.8916,
+      "words": [
+        {
+          "text": "ka",
+          "start": 23.1149,
+          "end": 23.2204,
+          "color": null
+        },
+        {
+          "text": "hemoglobin",
+          "start": 23.2204,
+          "end": 23.7483,
+          "color": "#EF4444"
+        },
+        {
+          "text": "low",
+          "start": 23.7483,
+          "end": 23.9066,
+          "color": "#EF4444"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 23.9066,
+      "end": 24.4489,
+      "words": [
+        {
+          "text": "rehta",
+          "start": 23.9066,
+          "end": 24.1706,
+          "color": null
+        },
+        {
+          "text": "hai!",
+          "start": 24.1706,
+          "end": 24.3289,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 24.4789,
+      "end": 25.5611,
+      "words": [
+        {
+          "text": "Tension",
+          "start": 24.4789,
+          "end": 25.1189,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "mat",
+          "start": 25.1189,
+          "end": 25.3932,
+          "color": null
+        },
+        {
+          "text": "le",
+          "start": 25.3932,
+          "end": 25.5761,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 25.5761,
+      "end": 26.0268,
+      "words": [
+        {
+          "text": "Iron!",
+          "start": 25.5761,
+          "end": 25.9418,
+          "color": "#38BDF8"
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 26.0418,
+      "end": 27.1327,
+      "words": [
+        {
+          "text": "Khane",
+          "start": 26.0418,
+          "end": 26.4368,
+          "color": null
+        },
+        {
+          "text": "mein",
+          "start": 26.4368,
+          "end": 26.7527,
+          "color": null
+        },
+        {
+          "text": "thoda",
+          "start": 26.7527,
+          "end": 27.1477,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 27.1477,
+      "end": 28.0016,
+      "words": [
+        {
+          "text": "Vitamin",
+          "start": 27.1477,
+          "end": 27.7007,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "C",
+          "start": 27.7007,
+          "end": 27.8587,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ho,",
+          "start": 27.8587,
+          "end": 28.0166,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 28.0166,
+      "end": 28.8706,
+      "words": [
+        {
+          "text": "toh",
+          "start": 28.0166,
+          "end": 28.2536,
+          "color": null
+        },
+        {
+          "text": "main",
+          "start": 28.2536,
+          "end": 28.5696,
+          "color": null
+        },
+        {
+          "text": "tera",
+          "start": 28.5696,
+          "end": 28.8856,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 28.8856,
+      "end": 29.8185,
+      "words": [
+        {
+          "text": "VIP",
+          "start": 28.8856,
+          "end": 29.1226,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "entry",
+          "start": 29.1226,
+          "end": 29.5175,
+          "color": null
+        },
+        {
+          "text": "pass",
+          "start": 29.5175,
+          "end": 29.8335,
+          "color": "#22C55E"
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 29.8335,
+      "end": 30.7285,
+      "words": [
+        {
+          "text": "banwa",
+          "start": 29.8335,
+          "end": 30.2285,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "dungi.",
+          "start": 30.2285,
+          "end": 30.6235,
+          "color": "#22C55E"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 30.7435,
+      "end": 31.5477,
+      "words": [
+        {
+          "text": "Aur",
+          "start": 30.7435,
+          "end": 30.9669,
+          "color": null
+        },
+        {
+          "text": "Chai",
+          "start": 30.9669,
+          "end": 31.2648,
+          "color": "#F59E0B"
+        },
+        {
+          "text": "bhai,",
+          "start": 31.2648,
+          "end": 31.5627,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 31.5627,
+      "end": 32.2924,
+      "words": [
+        {
+          "text": "tu",
+          "start": 31.5627,
+          "end": 31.7116,
+          "color": null
+        },
+        {
+          "text": "bas",
+          "start": 31.7116,
+          "end": 31.935,
+          "color": null
+        },
+        {
+          "text": "khane",
+          "start": 31.935,
+          "end": 32.3074,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 32.3074,
+      "end": 33.0372,
+      "words": [
+        {
+          "text": "ke",
+          "start": 32.3074,
+          "end": 32.4564,
+          "color": null
+        },
+        {
+          "text": "1",
+          "start": 32.4564,
+          "end": 32.6053,
+          "color": "#22C55E"
+        },
+        {
+          "text": "ghante",
+          "start": 32.6053,
+          "end": 33.0522,
+          "color": "#22C55E"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 33.0522,
+      "end": 33.9914,
+      "words": [
+        {
+          "text": "baad",
+          "start": 33.0522,
+          "end": 33.3501,
+          "color": null
+        },
+        {
+          "text": "aaya",
+          "start": 33.3501,
+          "end": 33.648,
+          "color": null
+        },
+        {
+          "text": "kar!",
+          "start": 33.648,
+          "end": 33.8714,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 34.0114,
+      "end": 35.0642,
+      "words": [
+        {
+          "text": "Deal",
+          "start": 34.0114,
+          "end": 34.4953,
+          "color": "#22C55E"
+        },
+        {
+          "text": "done!",
+          "start": 34.4953,
+          "end": 34.9792,
+          "color": "#22C55E"
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 35.0792,
+      "end": 36.1865,
+      "words": [
+        {
+          "text": "1",
+          "start": 35.0792,
+          "end": 35.2663,
+          "color": "#22C55E"
+        },
+        {
+          "text": "ghante",
+          "start": 35.2663,
+          "end": 35.8274,
+          "color": "#22C55E"
+        },
+        {
+          "text": "baad",
+          "start": 35.8274,
+          "end": 36.2015,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 36.2015,
+      "end": 37.1282,
+      "words": [
+        {
+          "text": "milte",
+          "start": 36.2015,
+          "end": 36.6691,
+          "color": null
+        },
+        {
+          "text": "hain\u2026",
+          "start": 36.6691,
+          "end": 37.0432,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 37.1432,
+      "end": 37.738,
+      "words": [
+        {
+          "text": "par",
+          "start": 37.1432,
+          "end": 37.3465,
+          "color": null
+        },
+        {
+          "text": "tab",
+          "start": 37.3465,
+          "end": 37.5497,
+          "color": null
+        },
+        {
+          "text": "tak",
+          "start": 37.5497,
+          "end": 37.753,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 37.753,
+      "end": 38.3477,
+      "words": [
+        {
+          "text": "ye",
+          "start": 37.753,
+          "end": 37.8885,
+          "color": null
+        },
+        {
+          "text": "video",
+          "start": 37.8885,
+          "end": 38.2272,
+          "color": null
+        },
+        {
+          "text": "us",
+          "start": 38.2272,
+          "end": 38.3627,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 38.3627,
+      "end": 39.0252,
+      "words": [
+        {
+          "text": "dost",
+          "start": 38.3627,
+          "end": 38.6337,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ko",
+          "start": 38.6337,
+          "end": 38.7692,
+          "color": null
+        },
+        {
+          "text": "bhej",
+          "start": 38.7692,
+          "end": 39.0402,
+          "color": "#38BDF8"
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 39.0402,
+      "end": 39.635,
+      "words": [
+        {
+          "text": "do",
+          "start": 39.0402,
+          "end": 39.1758,
+          "color": null
+        },
+        {
+          "text": "jo",
+          "start": 39.1758,
+          "end": 39.3113,
+          "color": null
+        },
+        {
+          "text": "khane",
+          "start": 39.3113,
+          "end": 39.65,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 39.65,
+      "end": 40.2448,
+      "words": [
+        {
+          "text": "ke",
+          "start": 39.65,
+          "end": 39.7855,
+          "color": null
+        },
+        {
+          "text": "saath",
+          "start": 39.7855,
+          "end": 40.1243,
+          "color": null
+        },
+        {
+          "text": "hi",
+          "start": 40.1243,
+          "end": 40.2598,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 40.2598,
+      "end": 41.0728,
+      "words": [
+        {
+          "text": "chai",
+          "start": 40.2598,
+          "end": 40.5308,
+          "color": "#F59E0B"
+        },
+        {
+          "text": "peeta",
+          "start": 40.5308,
+          "end": 40.8695,
+          "color": null
+        },
+        {
+          "text": "hai!",
+          "start": 40.8695,
+          "end": 41.0728,
+          "color": null
+        }
+      ]
+    }
+  ]
+}

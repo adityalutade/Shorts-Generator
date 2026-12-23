@@ -1,0 +1,10 @@
+import {Config} from '@remotion/cli/config';
+
+Config.setChromiumOpenGlRenderer('angle');
+Config.setVideoImageFormat('jpeg');
+Config.setJpegQuality(92);
+Config.setOverwriteOutput(true);
+Config.setPixelFormat('yuv420p');
+Config.setCodec('h264');
+Config.setCrf(18);
+Config.setBrowserExecutable('/usr/bin/google-chrome');

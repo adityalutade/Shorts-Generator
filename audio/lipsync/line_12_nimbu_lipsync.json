@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/pipeline_v4_3d/audio/clips/line_12_nimbu.wav",
+    "duration": 1.46
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.09, "value": "B" },
+    { "start": 0.09, "end": 0.23, "value": "A" },
+    { "start": 0.23, "end": 0.50, "value": "B" },
+    { "start": 0.50, "end": 0.58, "value": "A" },
+    { "start": 0.58, "end": 0.66, "value": "C" },
+    { "start": 0.66, "end": 0.78, "value": "A" },
+    { "start": 0.78, "end": 1.03, "value": "B" },
+    { "start": 1.03, "end": 1.10, "value": "C" },
+    { "start": 1.10, "end": 1.17, "value": "B" },
+    { "start": 1.17, "end": 1.31, "value": "F" },
+    { "start": 1.31, "end": 1.45, "value": "B" },
+    { "start": 1.45, "end": 1.46, "value": "X" }
+  ]
+}

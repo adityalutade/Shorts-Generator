@@ -1,0 +1,24 @@
+# Dependencies & build bundles
+node_modules
+.remotion-bundle/
+
+# Intermediate render outputs
+output/chunks/
+output/chai_vs_iron_v4_silent.mp4
+output/chai_vs_iron_v4_3d.mp4
+
+# Local environment & secret files
+.env
+.env.*
+!.env.example
+*.token
+*.key
+*.pem
+credentials*.json
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

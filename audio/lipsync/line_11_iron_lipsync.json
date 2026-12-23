@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/pipeline_v4_3d/audio/clips/line_11_iron.wav",
+    "duration": 3.16
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.03, "value": "B" },
+    { "start": 0.03, "end": 0.06, "value": "A" },
+    { "start": 0.06, "end": 0.13, "value": "B" },
+    { "start": 0.13, "end": 0.32, "value": "F" },
+    { "start": 0.32, "end": 0.37, "value": "E" },
+    { "start": 0.37, "end": 0.69, "value": "C" },
+    { "start": 0.69, "end": 0.83, "value": "B" },
+    { "start": 0.83, "end": 1.11, "value": "C" },
+    { "start": 1.11, "end": 1.18, "value": "B" },
+    { "start": 1.18, "end": 1.26, "value": "A" },
+    { "start": 1.26, "end": 1.35, "value": "C" },
+    { "start": 1.35, "end": 1.42, "value": "B" },
+    { "start": 1.42, "end": 1.50, "value": "A" },
+    { "start": 1.50, "end": 1.67, "value": "B" },
+    { "start": 1.67, "end": 1.74, "value": "C" },
+    { "start": 1.74, "end": 1.82, "value": "A" },
+    { "start": 1.82, "end": 1.88, "value": "H" },
+    { "start": 1.88, "end": 2.22, "value": "C" },
+    { "start": 2.22, "end": 2.36, "value": "E" },
+    { "start": 2.36, "end": 2.43, "value": "C" },
+    { "start": 2.43, "end": 2.51, "value": "A" },
+    { "start": 2.51, "end": 2.64, "value": "B" },
+    { "start": 2.64, "end": 2.71, "value": "C" },
+    { "start": 2.71, "end": 2.78, "value": "F" },
+    { "start": 2.78, "end": 2.85, "value": "C" },
+    { "start": 2.85, "end": 2.93, "value": "A" },
+    { "start": 2.93, "end": 3.15, "value": "C" },
+    { "start": 3.15, "end": 3.16, "value": "X" }
+  ]
+}
