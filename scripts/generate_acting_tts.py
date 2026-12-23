@@ -14,6 +14,7 @@ import base64
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import urllib.error
@@ -21,8 +22,12 @@ import urllib.request
 import wave
 from pathlib import Path
 
-ROOT = Path("/home/antigravity/pipeline_v4_3d")
-RHUBARB = Path("/home/antigravity/chai-vs-iron-rigged/tools/rhubarb/rhubarb")
+ROOT = Path(__file__).resolve().parent.parent
+RHUBARB = Path(
+    os.environ.get("RHUBARB_BIN")
+    or shutil.which("rhubarb")
+    or (Path.home() / ".local" / "bin" / "rhubarb")
+)
 sys.path.insert(0, str(ROOT / "scripts"))
 from script_config import CHARACTERS, FPS, HIGHLIGHTS, SEGMENTS
 

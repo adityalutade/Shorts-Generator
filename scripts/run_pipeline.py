@@ -4,7 +4,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path("/home/antigravity/pipeline_v4_3d")
+ROOT = Path(__file__).resolve().parent.parent
 
 
 def main():
