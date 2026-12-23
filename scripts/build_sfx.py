@@ -6,7 +6,7 @@ import struct
 import wave
 from pathlib import Path
 
-ROOT = Path("/home/antigravity/pipeline_v4_3d")
+ROOT = Path(__file__).resolve().parent.parent
 SR = 48000
 
 
