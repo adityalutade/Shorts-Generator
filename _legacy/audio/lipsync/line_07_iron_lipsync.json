@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/audio/clips/line_07_iron.wav",
+    "duration": 1.65
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.29, "value": "B" },
+    { "start": 0.29, "end": 0.43, "value": "D" },
+    { "start": 0.43, "end": 0.57, "value": "F" },
+    { "start": 0.57, "end": 0.65, "value": "A" },
+    { "start": 0.65, "end": 0.80, "value": "F" },
+    { "start": 0.80, "end": 1.08, "value": "D" },
+    { "start": 1.08, "end": 1.22, "value": "E" },
+    { "start": 1.22, "end": 1.64, "value": "B" },
+    { "start": 1.64, "end": 1.65, "value": "X" }
+  ]
+}

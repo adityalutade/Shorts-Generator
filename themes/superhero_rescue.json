@@ -1,0 +1,47 @@
+{
+  "theme_id": "superhero_rescue",
+  "best_for": [
+    "Nutrient team-ups",
+    "Vitamin boosts",
+    "Recovery and power-up Shorts"
+  ],
+  "lighting": {
+    "mood": "high_contrast_comic_energy_sparks",
+    "key_color_hex": "#FDE047",
+    "rim_left_hex": "#4ADE80",
+    "rim_right_hex": "#FB923C",
+    "polyhaven_hdri_search": "bright rim studio"
+  },
+  "camera_grammar": [
+    "orbit_hero_landing",
+    "slow_mo_impact_zoom",
+    "rapid_reaction_cutaway",
+    "wide_hero_trio"
+  ],
+  "caption_style": {
+    "font": "Baloo 2 ExtraBold",
+    "font_size": 70,
+    "base_color": "#FFFFFF",
+    "active_word_color": "#A3E635",
+    "outline_color": "#111827",
+    "outline_width": 7,
+    "pop_animation_ass": "\\t(0,80,\\fscx116\\fscy116)\\t(80,160,\\fscx100\\fscy100)",
+    "margin_v": 380,
+    "margin_l": 70,
+    "margin_r": 170
+  },
+  "badge_style": {
+    "shape": "angled_comic_burst",
+    "accent_color": "#22C55E",
+    "secondary_color": "#1E293B",
+    "text_color": "#FFFFFF"
+  },
+  "sfx_palette": [
+    "bollywood_dhol",
+    "superhero_whoosh",
+    "power_charge",
+    "citrus_zap",
+    "impact_boom",
+    "victory_ding"
+  ]
+}

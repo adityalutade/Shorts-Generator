@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/pipeline_v6_bollywood/audio/clips/line_01_scene_02_iron.wav",
+    "duration": 4.09
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.04, "value": "B" },
+    { "start": 0.04, "end": 0.08, "value": "E" },
+    { "start": 0.08, "end": 0.15, "value": "F" },
+    { "start": 0.15, "end": 0.22, "value": "C" },
+    { "start": 0.22, "end": 0.29, "value": "B" },
+    { "start": 0.29, "end": 0.43, "value": "C" },
+    { "start": 0.43, "end": 0.71, "value": "B" },
+    { "start": 0.71, "end": 0.79, "value": "A" },
+    { "start": 0.79, "end": 0.97, "value": "D" },
+    { "start": 0.97, "end": 1.11, "value": "C" },
+    { "start": 1.11, "end": 1.67, "value": "B" },
+    { "start": 1.67, "end": 1.81, "value": "C" },
+    { "start": 1.81, "end": 1.88, "value": "E" },
+    { "start": 1.88, "end": 1.96, "value": "A" },
+    { "start": 1.96, "end": 2.01, "value": "D" },
+    { "start": 2.01, "end": 2.26, "value": "F" },
+    { "start": 2.26, "end": 2.33, "value": "B" },
+    { "start": 2.33, "end": 2.54, "value": "C" },
+    { "start": 2.54, "end": 2.68, "value": "B" },
+    { "start": 2.68, "end": 2.81, "value": "A" },
+    { "start": 2.81, "end": 2.86, "value": "F" },
+    { "start": 2.86, "end": 3.05, "value": "B" },
+    { "start": 3.05, "end": 3.13, "value": "A" },
+    { "start": 3.13, "end": 3.27, "value": "D" },
+    { "start": 3.27, "end": 3.33, "value": "C" },
+    { "start": 3.33, "end": 3.41, "value": "A" },
+    { "start": 3.41, "end": 3.48, "value": "F" },
+    { "start": 3.48, "end": 3.54, "value": "C" },
+    { "start": 3.54, "end": 3.62, "value": "A" },
+    { "start": 3.62, "end": 3.73, "value": "F" },
+    { "start": 3.73, "end": 3.87, "value": "C" },
+    { "start": 3.87, "end": 4.08, "value": "B" },
+    { "start": 4.08, "end": 4.09, "value": "X" }
+  ]
+}

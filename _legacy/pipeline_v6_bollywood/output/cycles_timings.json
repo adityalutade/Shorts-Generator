@@ -1,0 +1,90 @@
+{
+  "engine": "Blender 4.0.2 Cycles (CPU)",
+  "hardware": "4-core Intel Xeon CPU @ 2.00GHz (no GPU, no OIDN)",
+  "settings": {
+    "resolution": "540x675 per panel (stitched to 1080x1350)",
+    "samples": 72,
+    "adaptive_sampling": true,
+    "max_bounces": 8,
+    "transmission_bounces": 8,
+    "caustics_reflective": false,
+    "caustics_refractive": false,
+    "sample_clamp_indirect": 3.0
+  },
+  "runs": [
+    {
+      "run_id": "v6_blender_cycles_pass_2",
+      "timestamp_utc": "2026-12-24T02:15:04Z",
+      "total_cycles_render_sec": 133.08,
+      "total_glb_export_sec": 1.28,
+      "per_character": {
+        "chai": {
+          "cycles_render_sec": 39.36,
+          "save_sec": 0.12,
+          "glb_export_sec": 0.45,
+          "glb_path": "assets/models/chai.glb",
+          "studio_png": "assets/renders/chai_studio.png"
+        },
+        "iron": {
+          "cycles_render_sec": 29.06,
+          "save_sec": 0.06,
+          "glb_export_sec": 0.29,
+          "glb_path": "assets/models/iron.glb",
+          "studio_png": "assets/renders/iron_studio.png"
+        },
+        "vitamin_c": {
+          "cycles_render_sec": 35.65,
+          "save_sec": 0.06,
+          "glb_export_sec": 0.32,
+          "glb_path": "assets/models/vitamin_c.glb",
+          "studio_png": "assets/renders/vitamin_c_studio.png"
+        },
+        "rbc": {
+          "cycles_render_sec": 29.01,
+          "save_sec": 0.07,
+          "glb_export_sec": 0.22,
+          "glb_path": "assets/models/rbc.glb",
+          "studio_png": "assets/renders/rbc_studio.png"
+        }
+      },
+      "notes": "Pass 2 fixed Blender 4.0 Subsurface Scale washout (0.06 -> 0.012) and added LightPath Shadow/Diffuse transparency for clean glass lighting on Chai."
+    },
+    {
+      "run_id": "v6_blender_cycles_pass_3",
+      "timestamp_utc": "2026-12-24T02:38:27Z",
+      "total_cycles_render_sec": 132.58,
+      "total_glb_export_sec": 1.41,
+      "per_character": {
+        "chai": {
+          "cycles_render_sec": 40.61,
+          "save_sec": 0.22,
+          "glb_export_sec": 0.57,
+          "glb_path": "assets/models/chai.glb",
+          "studio_png": "assets/renders/chai_studio.png"
+        },
+        "iron": {
+          "cycles_render_sec": 28.38,
+          "save_sec": 0.08,
+          "glb_export_sec": 0.31,
+          "glb_path": "assets/models/iron.glb",
+          "studio_png": "assets/renders/iron_studio.png"
+        },
+        "vitamin_c": {
+          "cycles_render_sec": 34.28,
+          "save_sec": 0.07,
+          "glb_export_sec": 0.29,
+          "glb_path": "assets/models/vitamin_c.glb",
+          "studio_png": "assets/renders/vitamin_c_studio.png"
+        },
+        "rbc": {
+          "cycles_render_sec": 29.31,
+          "save_sec": 0.06,
+          "glb_export_sec": 0.23,
+          "glb_path": "assets/models/rbc.glb",
+          "studio_png": "assets/renders/rbc_studio.png"
+        }
+      },
+      "notes": "Pass 3 polish: Chai curved beveled Wayfarers + feathered LayerWeight steam; Iron flush profile rivets + inward upper eyelids + thicker brows; Vitamin C plumper lemon + pleated shoulder-draped cape + bolder brows; RBC recessed mouth pocket + thicker dark brows + clean rim-clearing scratch arm."
+    }
+  ]
+}

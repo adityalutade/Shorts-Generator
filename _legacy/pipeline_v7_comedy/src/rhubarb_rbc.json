@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "provider": "gemini",
+    "character": "rbc"
+  },
+  "mouthCues": [
+    {
+      "start": 10.0541,
+      "end": 10.1241,
+      "value": "B"
+    },
+    {
+      "start": 10.1241,
+      "end": 10.2541,
+      "value": "F"
+    },
+    {
+      "start": 10.2541,
+      "end": 10.4541,
+      "value": "X"
+    },
+    {
+      "start": 10.4541,
+      "end": 10.6641,
+      "value": "F"
+    },
+    {
+      "start": 10.6641,
+      "end": 10.7341,
+      "value": "B"
+    },
+    {
+      "start": 10.7341,
+      "end": 10.8041,
+      "value": "C"
+    },
+    {
+      "start": 10.8041,
+      "end": 10.9441,
+      "value": "B"
+    },
+    {
+      "start": 10.9441,
+      "end": 11.0141,
+      "value": "G"
+    },
+    {
+      "start": 11.0141,
+      "end": 11.0841,
+      "value": "C"
+    },
+    {
+      "start": 11.0841,
+      "end": 11.1641,
+      "value": "A"
+    },
+    {
+      "start": 11.1641,
+      "end": 11.3541,
+      "value": "B"
+    },
+    {
+      "start": 11.3541,
+      "end": 11.4941,
+      "value": "C"
+    },
+    {
+      "start": 11.4941,
+      "end": 11.5641,
+      "value": "F"
+    },
+    {
+      "start": 11.5641,
+      "end": 11.5741,
+      "value": "X"
+    },
+    {
+      "start": 17.32,
+      "end": 17.4,
+      "value": "B"
+    },
+    {
+      "start": 17.4,
+      "end": 17.48,
+      "value": "A"
+    },
+    {
+      "start": 17.48,
+      "end": 17.6,
+      "value": "C"
+    },
+    {
+      "start": 17.6,
+      "end": 17.74,
+      "value": "B"
+    },
+    {
+      "start": 17.74,
+      "end": 17.93,
+      "value": "D"
+    },
+    {
+      "start": 17.93,
+      "end": 17.98,
+      "value": "C"
+    },
+    {
+      "start": 17.98,
+      "end": 18.16,
+      "value": "B"
+    },
+    {
+      "start": 18.16,
+      "end": 18.38,
+      "value": "X"
+    },
+    {
+      "start": 18.38,
+      "end": 18.45,
+      "value": "B"
+    },
+    {
+      "start": 18.45,
+      "end": 18.79,
+      "value": "C"
+    },
+    {
+      "start": 18.79,
+      "end": 19.14,
+      "value": "B"
+    },
+    {
+      "start": 19.14,
+      "end": 19.35,
+      "value": "C"
+    },
+    {
+      "start": 19.35,
+      "end": 19.56,
+      "value": "B"
+    },
+    {
+      "start": 19.56,
+      "end": 19.63,
+      "value": "F"
+    },
+    {
+      "start": 19.63,
+      "end": 19.73,
+      "value": "D"
+    },
+    {
+      "start": 19.73,
+      "end": 19.77,
+      "value": "C"
+    },
+    {
+      "start": 19.77,
+      "end": 19.85,
+      "value": "A"
+    },
+    {
+      "start": 19.85,
+      "end": 19.98,
+      "value": "B"
+    },
+    {
+      "start": 19.98,
+      "end": 20.12,
+      "value": "F"
+    },
+    {
+      "start": 20.12,
+      "end": 20.2,
+      "value": "A"
+    },
+    {
+      "start": 20.2,
+      "end": 20.43,
+      "value": "B"
+    },
+    {
+      "start": 20.43,
+      "end": 20.44,
+      "value": "X"
+    }
+  ]
+}

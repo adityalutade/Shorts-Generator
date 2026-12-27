@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/pipeline_v6_bollywood/audio/clips/line_00_scene_01_chai.wav",
+    "duration": 4.17
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "B" },
+    { "start": 0.05, "end": 0.17, "value": "H" },
+    { "start": 0.17, "end": 0.24, "value": "C" },
+    { "start": 0.24, "end": 0.59, "value": "B" },
+    { "start": 0.59, "end": 0.66, "value": "C" },
+    { "start": 0.66, "end": 0.76, "value": "A" },
+    { "start": 0.76, "end": 0.84, "value": "B" },
+    { "start": 0.84, "end": 1.05, "value": "F" },
+    { "start": 1.05, "end": 1.12, "value": "B" },
+    { "start": 1.12, "end": 1.26, "value": "E" },
+    { "start": 1.26, "end": 1.33, "value": "C" },
+    { "start": 1.33, "end": 1.44, "value": "A" },
+    { "start": 1.44, "end": 1.49, "value": "E" },
+    { "start": 1.49, "end": 1.54, "value": "B" },
+    { "start": 1.54, "end": 1.61, "value": "C" },
+    { "start": 1.61, "end": 1.89, "value": "B" },
+    { "start": 1.89, "end": 1.96, "value": "F" },
+    { "start": 1.96, "end": 2.03, "value": "C" },
+    { "start": 2.03, "end": 2.17, "value": "B" },
+    { "start": 2.17, "end": 2.24, "value": "C" },
+    { "start": 2.24, "end": 2.31, "value": "E" },
+    { "start": 2.31, "end": 2.52, "value": "B" },
+    { "start": 2.52, "end": 2.66, "value": "D" },
+    { "start": 2.66, "end": 2.73, "value": "B" },
+    { "start": 2.73, "end": 2.80, "value": "A" },
+    { "start": 2.80, "end": 2.97, "value": "B" },
+    { "start": 2.97, "end": 3.04, "value": "C" },
+    { "start": 3.04, "end": 3.39, "value": "B" },
+    { "start": 3.39, "end": 3.48, "value": "A" },
+    { "start": 3.48, "end": 3.67, "value": "B" },
+    { "start": 3.67, "end": 3.88, "value": "C" },
+    { "start": 3.88, "end": 3.95, "value": "B" },
+    { "start": 3.95, "end": 4.09, "value": "C" },
+    { "start": 4.09, "end": 4.16, "value": "B" },
+    { "start": 4.16, "end": 4.17, "value": "X" }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "theme_id": "masala_clash",
+  "best_for": [
+    "Food rivalries",
+    "Nutrient vs. habit clashes",
+    "Tapori vs. hero showdowns"
+  ],
+  "lighting": {
+    "mood": "warm_golden_tapri_with_magenta_cyan_rims",
+    "key_color_hex": "#FFC46B",
+    "rim_left_hex": "#3BE0FF",
+    "rim_right_hex": "#FF4DA6",
+    "polyhaven_hdri_search": "warm indoor cafe studio"
+  },
+  "camera_grammar": [
+    "whip_pan",
+    "dutch_tilt_swagger",
+    "low_angle_push_in",
+    "z_portal_dolly",
+    "deadpan_macro_closeup"
+  ],
+  "caption_style": {
+    "font": "Baloo 2 ExtraBold",
+    "font_size": 68,
+    "base_color": "#FFFFFF",
+    "active_word_color": "#FFD43B",
+    "outline_color": "#141414",
+    "outline_width": 6,
+    "pop_animation_ass": "\\t(0,90,\\fscx112\\fscy112)\\t(90,180,\\fscx100\\fscy100)",
+    "margin_v": 380,
+    "margin_l": 70,
+    "margin_r": 170
+  },
+  "badge_style": {
+    "shape": "rounded_pill_bold_border",
+    "accent_color": "#FF8C1A",
+    "secondary_color": "#0F172A",
+    "text_color": "#FFFFFF"
+  },
+  "sfx_palette": [
+    "slurp",
+    "whip_whoosh",
+    "brass_sting",
+    "boing",
+    "rope_snap",
+    "record_scratch",
+    "bollywood_dhol",
+    "citrus_zap",
+    "victory_ding",
+    "comedy_rimshot"
+  ]
+}

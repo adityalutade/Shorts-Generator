@@ -1,0 +1,52 @@
+{
+  "resolution": "720x1280",
+  "results": [
+    {
+      "engine_id": "blender_workbench",
+      "label": "Blender 4.0 Workbench (OpenGL Studio)",
+      "cold_frame_sec": 4.386,
+      "steady_sec_per_frame": 4.885,
+      "projected_1350_frames_min": 109.9,
+      "frame_times_sec": [
+        4.386,
+        4.885
+      ],
+      "sample_png": "output/bench/blender_workbench.png"
+    },
+    {
+      "engine_id": "blender_eevee",
+      "label": "Blender 4.0 EEVEE (16 TAA + SSR + Bloom)",
+      "cold_frame_sec": 59.464,
+      "steady_sec_per_frame": 21.49,
+      "projected_1350_frames_min": 483.5,
+      "frame_times_sec": [
+        59.464,
+        21.49
+      ],
+      "sample_png": "output/bench/blender_eevee.png"
+    },
+    {
+      "engine_id": "blender_cycles_fast",
+      "label": "Blender 4.0 Cycles Fast (16s Adaptive)",
+      "cold_frame_sec": 34.393,
+      "steady_sec_per_frame": 32.291,
+      "projected_1350_frames_min": 726.5,
+      "frame_times_sec": [
+        34.393,
+        32.291
+      ],
+      "sample_png": "output/bench/blender_cycles_fast.png"
+    },
+    {
+      "engine_id": "blender_cycles_hq",
+      "label": "Blender 4.0 Cycles Cinema (64s Raytraced)",
+      "cold_frame_sec": 106.187,
+      "steady_sec_per_frame": 106.187,
+      "projected_1350_frames_min": 2389.2,
+      "frame_times_sec": [
+        106.187
+      ],
+      "sample_png": "output/bench/blender_cycles_hq.png"
+    }
+  ]
+}

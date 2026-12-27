@@ -1,0 +1,35 @@
+{
+  "char_id": "rbc",
+  "display_name": "RBC",
+  "role": "Clueless comic-relief sidekick (red blood cell)",
+  "locked": true,
+  "asset_type": "layered_25d",
+  "supported_upgrade_asset_type": "glb_3d",
+  "reference_images": [
+    "cast/rbc/references/turnaround_sheet.jpg",
+    "cast/_master/cast_lineup_master.jpg"
+  ],
+  "relative_height_ratio": 0.72,
+  "speaker_pill_color": "#DC2626",
+  "appearance": "Smaller plump round crimson-red biconcave disc with glossy subsurface shading, big wide clueless eyes, bold dark worried eyebrows, tiny red limbs, small clipboard in hand, clean recessed mouth cavity (closed X when silent).",
+  "personality": "Slightly clueless, deadpan reactions, asks the audience's questions.",
+  "distinct_from": "iron",
+  "mouth_set": "rhubarb_GHX_shape_keys_or_swaps",
+  "silence_shape": "X",
+  "voice": {
+    "archetype": "Light, slightly nasally deadpan sidekick",
+    "delivery": "Higher, wide-eyed, puzzled cadence; slow double-take timing",
+    "hindi_grammar": "male",
+    "seed_clip_hi": "cast/rbc/voice/voice_seed_hi.wav",
+    "seed_clip_en": "cast/rbc/voice/voice_seed_en.wav",
+    "tts_backend_hi": "IndicF5 (MIT) / Indic Parler-TTS (Apache 2.0)",
+    "tts_backend_en": "Kokoro-82M (Apache 2.0) / Piper (MIT)",
+    "ffmpeg_signature_preset": {
+      "pitch_semitones_approx": 2.5,
+      "eq_boost": "mild high-pass ~140 Hz",
+      "compression": "flat deadpan dynamics",
+      "tempo": 0.98,
+      "note": "Starting point; tune by ear on first voice test and lock seed WAV."
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "char_id": "vitamin_c",
+  "display_name": "Vitamin C",
+  "role": "Dramatic Bollywood superhero / iron-absorption booster",
+  "locked": true,
+  "asset_type": "layered_25d",
+  "supported_upgrade_asset_type": "glb_3d",
+  "reference_images": [
+    "cast/vitamin_c/references/turnaround_sheet.jpg",
+    "cast/_master/cast_lineup_master.jpg"
+  ],
+  "relative_height_ratio": 0.88,
+  "speaker_pill_color": "#16A34A",
+  "appearance": "Plump bright yellow dimpled lemon superhero with green leaf stem, flowing glossy green cape draped behind shoulders, bold C clasp emblem, green gloves and boots, confident heroic smile.",
+  "personality": "Overdramatic, booming energy, grand entrances.",
+  "catchphrase_hi": "Vitamin C aa gaya, boss!",
+  "catchphrase_en": "Vitamin C just crashed the chat, boss!",
+  "mouth_set": "rhubarb_GHX_shape_keys_or_swaps",
+  "silence_shape": "X",
+  "voice": {
+    "archetype": "Booming, theatrical Bollywood superhero male",
+    "delivery": "Over-the-top chest voice, crisp enunciation, triumphant bursts",
+    "hindi_grammar": "male",
+    "seed_clip_hi": "cast/vitamin_c/voice/voice_seed_hi.wav",
+    "seed_clip_en": "cast/vitamin_c/voice/voice_seed_en.wav",
+    "tts_backend_hi": "IndicF5 (MIT) / Indic Parler-TTS (Apache 2.0)",
+    "tts_backend_en": "Kokoro-82M (Apache 2.0) / Piper (MIT)",
+    "ffmpeg_signature_preset": {
+      "pitch_semitones_approx": -0.5,
+      "eq_boost": "bright top end ~4 kHz",
+      "fx": "subtle stereo widen / hall slapback on hero landing line",
+      "tempo": 1.0,
+      "note": "Starting point; tune by ear on first voice test and lock seed WAV."
+    }
+  }
+}

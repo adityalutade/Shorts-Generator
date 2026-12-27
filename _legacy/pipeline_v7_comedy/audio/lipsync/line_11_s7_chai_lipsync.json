@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/pipeline_v7_comedy/audio/clips/line_11_s7_chai.wav",
+    "duration": 2.90
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.29, "value": "B" },
+    { "start": 0.29, "end": 0.36, "value": "C" },
+    { "start": 0.36, "end": 0.49, "value": "A" },
+    { "start": 0.49, "end": 0.94, "value": "E" },
+    { "start": 0.94, "end": 1.01, "value": "C" },
+    { "start": 1.01, "end": 1.36, "value": "B" },
+    { "start": 1.36, "end": 1.44, "value": "A" },
+    { "start": 1.44, "end": 1.68, "value": "F" },
+    { "start": 1.68, "end": 1.73, "value": "E" },
+    { "start": 1.73, "end": 1.91, "value": "C" },
+    { "start": 1.91, "end": 2.12, "value": "B" },
+    { "start": 2.12, "end": 2.26, "value": "E" },
+    { "start": 2.26, "end": 2.75, "value": "B" },
+    { "start": 2.75, "end": 2.82, "value": "C" },
+    { "start": 2.82, "end": 2.89, "value": "B" },
+    { "start": 2.89, "end": 2.90, "value": "X" }
+  ]
+}

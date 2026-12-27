@@ -1,9 +1,15 @@
 # Dependencies & build bundles
 node_modules
 .remotion-bundle/
+assets/voices/
 
 # Intermediate render outputs
-output/chunks/
+output/chunks*/
+_legacy/output/chunks*/
+_legacy/**/chunks*/
+work/*/conformed/
+work/*/overlays/
+work/*/audio/
 output/chai_vs_iron_v4_silent.mp4
 output/chai_vs_iron_v4_3d.mp4
 

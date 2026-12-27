@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/pipeline_v7_comedy/audio/clips/line_05_s4_rbc.wav",
+    "duration": 3.12
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.08, "value": "B" },
+    { "start": 0.08, "end": 0.16, "value": "A" },
+    { "start": 0.16, "end": 0.28, "value": "C" },
+    { "start": 0.28, "end": 0.42, "value": "B" },
+    { "start": 0.42, "end": 0.61, "value": "D" },
+    { "start": 0.61, "end": 0.66, "value": "C" },
+    { "start": 0.66, "end": 0.84, "value": "B" },
+    { "start": 0.84, "end": 1.06, "value": "X" },
+    { "start": 1.06, "end": 1.13, "value": "B" },
+    { "start": 1.13, "end": 1.47, "value": "C" },
+    { "start": 1.47, "end": 1.82, "value": "B" },
+    { "start": 1.82, "end": 2.03, "value": "C" },
+    { "start": 2.03, "end": 2.24, "value": "B" },
+    { "start": 2.24, "end": 2.31, "value": "F" },
+    { "start": 2.31, "end": 2.41, "value": "D" },
+    { "start": 2.41, "end": 2.45, "value": "C" },
+    { "start": 2.45, "end": 2.53, "value": "A" },
+    { "start": 2.53, "end": 2.66, "value": "B" },
+    { "start": 2.66, "end": 2.80, "value": "F" },
+    { "start": 2.80, "end": 2.88, "value": "A" },
+    { "start": 2.88, "end": 3.11, "value": "B" },
+    { "start": 3.11, "end": 3.12, "value": "X" }
+  ]
+}

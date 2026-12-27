@@ -1,0 +1,47 @@
+{
+  "theme_id": "body_detective",
+  "best_for": [
+    "Myth-busters",
+    "Curiosity hooks",
+    "Wait-is-that-true science checks"
+  ],
+  "lighting": {
+    "mood": "moody_teal_and_amber_spotlight",
+    "key_color_hex": "#2DD4BF",
+    "rim_left_hex": "#F59E0B",
+    "rim_right_hex": "#0EA5E9",
+    "polyhaven_hdri_search": "dark studio spotlight"
+  },
+  "camera_grammar": [
+    "slow_suspense_push_in",
+    "split_screen_clue",
+    "deadpan_macro_closeup",
+    "overhead_evidence_shot"
+  ],
+  "caption_style": {
+    "font": "Baloo 2 ExtraBold",
+    "font_size": 64,
+    "base_color": "#F8FAFC",
+    "active_word_color": "#22D3EE",
+    "outline_color": "#0B1120",
+    "outline_width": 6,
+    "pop_animation_ass": "\\t(0,110,\\fscx108\\fscy108)\\t(110,200,\\fscx100\\fscy100)",
+    "margin_v": 380,
+    "margin_l": 70,
+    "margin_r": 170
+  },
+  "badge_style": {
+    "shape": "case_file_tag",
+    "accent_color": "#06B6D4",
+    "secondary_color": "#0F172A",
+    "text_color": "#FFFFFF"
+  },
+  "sfx_palette": [
+    "heartbeat_thump",
+    "magnifying_ping",
+    "record_scratch",
+    "stamp_thud",
+    "awkward_chime",
+    "reveal_swell"
+  ]
+}

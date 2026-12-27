@@ -1,0 +1,1055 @@
+{
+  "version": 6,
+  "episode_id": "ep01_chai_vs_iron",
+  "provider": "gemini+edge-fallback",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_duration": 45.0,
+  "total_frames": 1350,
+  "characters": {
+    "chai": {
+      "name": "CHAI",
+      "color": "#F59E0B",
+      "bg": "rgba(120, 53, 15, 0.92)"
+    },
+    "iron": {
+      "name": "IRON",
+      "color": "#CBD5E1",
+      "bg": "rgba(51, 65, 85, 0.92)"
+    },
+    "vitamin_c": {
+      "name": "VITAMIN C",
+      "color": "#FFD43B",
+      "bg": "rgba(21, 128, 61, 0.92)"
+    },
+    "rbc": {
+      "name": "RBC",
+      "color": "#FB7185",
+      "bg": "rgba(159, 18, 57, 0.92)"
+    }
+  },
+  "beats": [
+    {
+      "scene_id": "scene_01",
+      "title": "Intake Hook",
+      "start": 0.0,
+      "end": 5.0,
+      "on_screen_text": "CHAI vs. IRON \u2615",
+      "sfx": [
+        "slurp",
+        "whip_whoosh",
+        "brass_sting"
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "title": "The Absorption Gate",
+      "start": 5.0,
+      "end": 14.0,
+      "on_screen_text": "Non-Heme Iron Slowed",
+      "sfx": [
+        "boing",
+        "rope_snap"
+      ]
+    },
+    {
+      "scene_id": "transition_02_03",
+      "title": "Zoom-Through Bridge",
+      "start": 14.0,
+      "end": 15.0,
+      "on_screen_text": "",
+      "sfx": [
+        "zoom_whoosh",
+        "conveyor_hum"
+      ]
+    },
+    {
+      "scene_id": "scene_03",
+      "title": "RBC Reaction Check",
+      "start": 15.0,
+      "end": 23.0,
+      "on_screen_text": "Iron \u2260 RBC",
+      "sfx": [
+        "record_scratch",
+        "awkward_chime"
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "title": "Vitamin C Hero Entry",
+      "start": 23.0,
+      "end": 33.0,
+      "on_screen_text": "Vitamin C = Iron Booster",
+      "sfx": [
+        "bollywood_dhol",
+        "citrus_zap"
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "title": "Payoff & Punchline",
+      "start": 33.0,
+      "end": 45.0,
+      "on_screen_text": "ICMR-NIN Tip: 1-Hr Gap (Educational only)",
+      "sfx": [
+        "victory_ding",
+        "comedy_rimshot"
+      ]
+    }
+  ],
+  "vo_segments": [
+    {
+      "idx": 0,
+      "line_id": "line_00_scene_01_chai",
+      "scene_id": "scene_01",
+      "char": "chai",
+      "wav": "audio/clips/line_00_scene_01_chai.wav",
+      "start": 0.55,
+      "end": 4.729,
+      "duration": 4.179,
+      "caption_text": "Lunch khatam nahi hua aur main entry maar raha hoon! Apun ke aage sab fika hai!"
+    },
+    {
+      "idx": 1,
+      "line_id": "line_01_scene_02_iron",
+      "scene_id": "scene_02",
+      "char": "iron",
+      "wav": "audio/clips/line_01_scene_02_iron.wav",
+      "start": 5.16,
+      "end": 9.2557,
+      "duration": 4.0957,
+      "caption_text": "Oye! Har jagah tera hi drama kyun? Bhai, mujhe bhi kaam karne de!"
+    },
+    {
+      "idx": 2,
+      "line_id": "line_02_scene_02_chai",
+      "scene_id": "scene_02",
+      "char": "chai",
+      "wav": "audio/clips/line_02_scene_02_chai.wav",
+      "start": 9.3957,
+      "end": 11.9633,
+      "duration": 2.5676,
+      "caption_text": "Tu pehle line mein lag ja, metal ke dabbe!"
+    },
+    {
+      "idx": 3,
+      "line_id": "line_03_scene_03_rbc",
+      "scene_id": "scene_03",
+      "char": "rbc",
+      "wav": "audio/clips/line_03_scene_03_rbc.wav",
+      "start": 15.16,
+      "end": 19.328,
+      "duration": 4.168,
+      "caption_text": "Wait\u2026 toh Chai blood block nahi karta, bas entry slow karta hai?"
+    },
+    {
+      "idx": 4,
+      "line_id": "line_04_scene_03_iron",
+      "scene_id": "scene_03",
+      "char": "iron",
+      "wav": "audio/clips/line_04_scene_03_iron.wav",
+      "start": 19.468,
+      "end": 22.577,
+      "duration": 3.109,
+      "caption_text": "Meri life mein ek hi problem hai... TU!"
+    },
+    {
+      "idx": 5,
+      "line_id": "line_05_scene_04_vitamin_c",
+      "scene_id": "scene_04",
+      "char": "vitamin_c",
+      "wav": "audio/clips/line_05_scene_04_vitamin_c.wav",
+      "start": 23.16,
+      "end": 29.7496,
+      "duration": 6.5896,
+      "caption_text": "Bas! Ab hero ki entry hogi! Vitamin C ki entry ho gayi, boss!"
+    },
+    {
+      "idx": 6,
+      "line_id": "line_06_scene_04_chai",
+      "scene_id": "scene_04",
+      "char": "chai",
+      "wav": "audio/clips/line_06_scene_04_chai.wav",
+      "start": 29.8896,
+      "end": 31.4591,
+      "duration": 1.5695,
+      "caption_text": "Yeh toh cheating hai, bhai!"
+    },
+    {
+      "idx": 7,
+      "line_id": "line_07_scene_05_iron",
+      "scene_id": "scene_05",
+      "char": "iron",
+      "wav": "audio/clips/line_07_scene_05_iron.wav",
+      "start": 33.16,
+      "end": 35.9334,
+      "duration": 2.7734,
+      "caption_text": "Chai chhodni nahi hai, bas timing sudharni hai!"
+    },
+    {
+      "idx": 8,
+      "line_id": "line_08_scene_05_chai",
+      "scene_id": "scene_05",
+      "char": "chai",
+      "wav": "audio/clips/line_08_scene_05_chai.wav",
+      "start": 36.0734,
+      "end": 38.9369,
+      "duration": 2.8635,
+      "caption_text": "Ek ghante baad milte hain\u2026 tab tak share kar de!"
+    }
+  ],
+  "speaker_windows": [
+    {
+      "char": "chai",
+      "start": 0.55,
+      "end": 4.729,
+      "scene_id": "scene_01"
+    },
+    {
+      "char": "iron",
+      "start": 5.16,
+      "end": 9.2557,
+      "scene_id": "scene_02"
+    },
+    {
+      "char": "chai",
+      "start": 9.3957,
+      "end": 11.9633,
+      "scene_id": "scene_02"
+    },
+    {
+      "char": "rbc",
+      "start": 15.16,
+      "end": 19.328,
+      "scene_id": "scene_03"
+    },
+    {
+      "char": "iron",
+      "start": 19.468,
+      "end": 22.577,
+      "scene_id": "scene_03"
+    },
+    {
+      "char": "vitamin_c",
+      "start": 23.16,
+      "end": 29.7496,
+      "scene_id": "scene_04"
+    },
+    {
+      "char": "chai",
+      "start": 29.8896,
+      "end": 31.4591,
+      "scene_id": "scene_04"
+    },
+    {
+      "char": "iron",
+      "start": 33.16,
+      "end": 35.9334,
+      "scene_id": "scene_05"
+    },
+    {
+      "char": "chai",
+      "start": 36.0734,
+      "end": 38.9369,
+      "scene_id": "scene_05"
+    }
+  ],
+  "captions": [
+    {
+      "char": "chai",
+      "start": 0.55,
+      "end": 1.7483,
+      "words": [
+        {
+          "text": "Lunch",
+          "start": 0.55,
+          "end": 0.887,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "khatam",
+          "start": 0.887,
+          "end": 1.2914,
+          "color": null
+        },
+        {
+          "text": "nahi",
+          "start": 1.2914,
+          "end": 1.561,
+          "color": null
+        },
+        {
+          "text": "hua",
+          "start": 1.561,
+          "end": 1.7633,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 1.7633,
+      "end": 2.8267,
+      "words": [
+        {
+          "text": "aur",
+          "start": 1.7633,
+          "end": 1.9655,
+          "color": null
+        },
+        {
+          "text": "main",
+          "start": 1.9655,
+          "end": 2.2351,
+          "color": null
+        },
+        {
+          "text": "entry",
+          "start": 2.2351,
+          "end": 2.5721,
+          "color": null
+        },
+        {
+          "text": "maar",
+          "start": 2.5721,
+          "end": 2.8417,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 2.8417,
+      "end": 3.3659,
+      "words": [
+        {
+          "text": "raha",
+          "start": 2.8417,
+          "end": 3.1113,
+          "color": null
+        },
+        {
+          "text": "hoon!",
+          "start": 3.1113,
+          "end": 3.3809,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 3.3809,
+      "end": 4.2422,
+      "words": [
+        {
+          "text": "Apun",
+          "start": 3.3809,
+          "end": 3.6505,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ke",
+          "start": 3.6505,
+          "end": 3.7854,
+          "color": null
+        },
+        {
+          "text": "aage",
+          "start": 3.7854,
+          "end": 4.055,
+          "color": null
+        },
+        {
+          "text": "sab",
+          "start": 4.055,
+          "end": 4.2572,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 4.2572,
+      "end": 4.849,
+      "words": [
+        {
+          "text": "fika",
+          "start": 4.2572,
+          "end": 4.5268,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "hai!",
+          "start": 4.5268,
+          "end": 4.729,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 5.16,
+      "end": 5.3958,
+      "words": [
+        {
+          "text": "Oye!",
+          "start": 5.16,
+          "end": 5.4108,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 5.4108,
+      "end": 6.566,
+      "words": [
+        {
+          "text": "Har",
+          "start": 5.4108,
+          "end": 5.6615,
+          "color": null
+        },
+        {
+          "text": "jagah",
+          "start": 5.6615,
+          "end": 6.0794,
+          "color": null
+        },
+        {
+          "text": "tera",
+          "start": 6.0794,
+          "end": 6.4138,
+          "color": null
+        },
+        {
+          "text": "hi",
+          "start": 6.4138,
+          "end": 6.581,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 6.581,
+      "end": 7.3182,
+      "words": [
+        {
+          "text": "drama",
+          "start": 6.581,
+          "end": 6.9989,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "kyun?",
+          "start": 6.9989,
+          "end": 7.3332,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 7.3332,
+      "end": 8.6556,
+      "words": [
+        {
+          "text": "Bhai,",
+          "start": 7.3332,
+          "end": 7.6676,
+          "color": null
+        },
+        {
+          "text": "mujhe",
+          "start": 7.6676,
+          "end": 8.0855,
+          "color": null
+        },
+        {
+          "text": "bhi",
+          "start": 8.0855,
+          "end": 8.3363,
+          "color": null
+        },
+        {
+          "text": "kaam",
+          "start": 8.3363,
+          "end": 8.6706,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 8.6706,
+      "end": 9.3757,
+      "words": [
+        {
+          "text": "karne",
+          "start": 8.6706,
+          "end": 9.0885,
+          "color": null
+        },
+        {
+          "text": "de!",
+          "start": 9.0885,
+          "end": 9.2557,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 9.3957,
+      "end": 10.5843,
+      "words": [
+        {
+          "text": "Tu",
+          "start": 9.3957,
+          "end": 9.5562,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "pehle",
+          "start": 9.5562,
+          "end": 9.9574,
+          "color": null
+        },
+        {
+          "text": "line",
+          "start": 9.9574,
+          "end": 10.2783,
+          "color": null
+        },
+        {
+          "text": "mein",
+          "start": 10.2783,
+          "end": 10.5993,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 10.5993,
+      "end": 11.5471,
+      "words": [
+        {
+          "text": "lag",
+          "start": 10.5993,
+          "end": 10.84,
+          "color": null
+        },
+        {
+          "text": "ja,",
+          "start": 10.84,
+          "end": 11.0005,
+          "color": null
+        },
+        {
+          "text": "metal",
+          "start": 11.0005,
+          "end": 11.4016,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ke",
+          "start": 11.4016,
+          "end": 11.5621,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 11.5621,
+      "end": 12.0833,
+      "words": [
+        {
+          "text": "dabbe!",
+          "start": 11.5621,
+          "end": 11.9633,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "rbc",
+      "start": 15.16,
+      "end": 15.4784,
+      "words": [
+        {
+          "text": "Wait\u2026",
+          "start": 15.16,
+          "end": 15.4934,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "rbc",
+      "start": 15.4934,
+      "end": 16.8956,
+      "words": [
+        {
+          "text": "toh",
+          "start": 15.4934,
+          "end": 15.7435,
+          "color": null
+        },
+        {
+          "text": "Chai",
+          "start": 15.7435,
+          "end": 16.077,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "blood",
+          "start": 16.077,
+          "end": 16.4938,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "block",
+          "start": 16.4938,
+          "end": 16.9106,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "rbc",
+      "start": 16.9106,
+      "end": 18.3127,
+      "words": [
+        {
+          "text": "nahi",
+          "start": 16.9106,
+          "end": 17.244,
+          "color": null
+        },
+        {
+          "text": "karta,",
+          "start": 17.244,
+          "end": 17.6608,
+          "color": null
+        },
+        {
+          "text": "bas",
+          "start": 17.6608,
+          "end": 17.9109,
+          "color": null
+        },
+        {
+          "text": "entry",
+          "start": 17.9109,
+          "end": 18.3277,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "rbc",
+      "start": 18.3277,
+      "end": 19.448,
+      "words": [
+        {
+          "text": "slow",
+          "start": 18.3277,
+          "end": 18.6611,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "karta",
+          "start": 18.6611,
+          "end": 19.0779,
+          "color": null
+        },
+        {
+          "text": "hai?",
+          "start": 19.0779,
+          "end": 19.328,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 19.468,
+      "end": 21.0075,
+      "words": [
+        {
+          "text": "Meri",
+          "start": 19.468,
+          "end": 19.9121,
+          "color": null
+        },
+        {
+          "text": "life",
+          "start": 19.9121,
+          "end": 20.3563,
+          "color": null
+        },
+        {
+          "text": "mein",
+          "start": 20.3563,
+          "end": 20.8004,
+          "color": null
+        },
+        {
+          "text": "ek",
+          "start": 20.8004,
+          "end": 21.0225,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 21.0225,
+      "end": 22.3399,
+      "words": [
+        {
+          "text": "hi",
+          "start": 21.0225,
+          "end": 21.2446,
+          "color": null
+        },
+        {
+          "text": "problem",
+          "start": 21.2446,
+          "end": 22.0218,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "hai...",
+          "start": 22.0218,
+          "end": 22.3549,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 22.3549,
+      "end": 22.697,
+      "words": [
+        {
+          "text": "TU!",
+          "start": 22.3549,
+          "end": 22.577,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "vitamin_c",
+      "start": 23.16,
+      "end": 23.5748,
+      "words": [
+        {
+          "text": "Bas!",
+          "start": 23.16,
+          "end": 23.5898,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "vitamin_c",
+      "start": 23.5898,
+      "end": 25.437,
+      "words": [
+        {
+          "text": "Ab",
+          "start": 23.5898,
+          "end": 23.8763,
+          "color": null
+        },
+        {
+          "text": "hero",
+          "start": 23.8763,
+          "end": 24.4493,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ki",
+          "start": 24.4493,
+          "end": 24.7358,
+          "color": null
+        },
+        {
+          "text": "entry",
+          "start": 24.7358,
+          "end": 25.452,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "vitamin_c",
+      "start": 25.452,
+      "end": 26.01,
+      "words": [
+        {
+          "text": "hogi!",
+          "start": 25.452,
+          "end": 26.025,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "vitamin_c",
+      "start": 26.025,
+      "end": 28.3021,
+      "words": [
+        {
+          "text": "Vitamin",
+          "start": 26.025,
+          "end": 27.0278,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "C",
+          "start": 27.0278,
+          "end": 27.3143,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ki",
+          "start": 27.3143,
+          "end": 27.6008,
+          "color": null
+        },
+        {
+          "text": "entry",
+          "start": 27.6008,
+          "end": 28.3171,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "vitamin_c",
+      "start": 28.3171,
+      "end": 29.8696,
+      "words": [
+        {
+          "text": "ho",
+          "start": 28.3171,
+          "end": 28.6036,
+          "color": null
+        },
+        {
+          "text": "gayi,",
+          "start": 28.6036,
+          "end": 29.1766,
+          "color": null
+        },
+        {
+          "text": "boss!",
+          "start": 29.1766,
+          "end": 29.7496,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 29.8896,
+      "end": 31.1451,
+      "words": [
+        {
+          "text": "Yeh",
+          "start": 29.8896,
+          "end": 30.1138,
+          "color": null
+        },
+        {
+          "text": "toh",
+          "start": 30.1138,
+          "end": 30.338,
+          "color": null
+        },
+        {
+          "text": "cheating",
+          "start": 30.338,
+          "end": 30.9359,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "hai,",
+          "start": 30.9359,
+          "end": 31.1601,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 31.1601,
+      "end": 31.5791,
+      "words": [
+        {
+          "text": "bhai!",
+          "start": 31.1601,
+          "end": 31.4591,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 33.16,
+      "end": 34.4587,
+      "words": [
+        {
+          "text": "Chai",
+          "start": 33.16,
+          "end": 33.4519,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "chhodni",
+          "start": 33.4519,
+          "end": 33.9628,
+          "color": null
+        },
+        {
+          "text": "nahi",
+          "start": 33.9628,
+          "end": 34.2548,
+          "color": null
+        },
+        {
+          "text": "hai,",
+          "start": 34.2548,
+          "end": 34.4737,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 34.4737,
+      "end": 36.0534,
+      "words": [
+        {
+          "text": "bas",
+          "start": 34.4737,
+          "end": 34.6927,
+          "color": null
+        },
+        {
+          "text": "timing",
+          "start": 34.6927,
+          "end": 35.1306,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "sudharni",
+          "start": 35.1306,
+          "end": 35.7144,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "hai!",
+          "start": 35.7144,
+          "end": 35.9334,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 36.0734,
+      "end": 37.3741,
+      "words": [
+        {
+          "text": "Ek",
+          "start": 36.0734,
+          "end": 36.2282,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ghante",
+          "start": 36.2282,
+          "end": 36.6925,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "baad",
+          "start": 36.6925,
+          "end": 37.0021,
+          "color": null
+        },
+        {
+          "text": "milte",
+          "start": 37.0021,
+          "end": 37.3891,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 37.3891,
+      "end": 37.6836,
+      "words": [
+        {
+          "text": "hain\u2026",
+          "start": 37.3891,
+          "end": 37.6986,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 37.6986,
+      "end": 38.7671,
+      "words": [
+        {
+          "text": "tab",
+          "start": 37.6986,
+          "end": 37.9308,
+          "color": null
+        },
+        {
+          "text": "tak",
+          "start": 37.9308,
+          "end": 38.163,
+          "color": null
+        },
+        {
+          "text": "share",
+          "start": 38.163,
+          "end": 38.5499,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "kar",
+          "start": 38.5499,
+          "end": 38.7821,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 38.7821,
+      "end": 38.9369,
+      "words": [
+        {
+          "text": "de!",
+          "start": 38.7821,
+          "end": 38.9369,
+          "color": null
+        }
+      ]
+    }
+  ]
+}

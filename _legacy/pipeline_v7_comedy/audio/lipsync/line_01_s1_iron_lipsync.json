@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/pipeline_v7_comedy/audio/clips/line_01_s1_iron.wav",
+    "duration": 1.34
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.18, "value": "B" },
+    { "start": 0.18, "end": 0.46, "value": "C" },
+    { "start": 0.46, "end": 0.81, "value": "B" },
+    { "start": 0.81, "end": 0.88, "value": "C" },
+    { "start": 0.88, "end": 1.02, "value": "B" },
+    { "start": 1.02, "end": 1.10, "value": "A" },
+    { "start": 1.10, "end": 1.33, "value": "F" },
+    { "start": 1.33, "end": 1.34, "value": "X" }
+  ]
+}

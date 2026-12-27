@@ -1,0 +1,54 @@
+{
+  "chai": {
+    "source": "chai_ref.jpg",
+    "box": [
+      256,
+      480,
+      598,
+      1028
+    ],
+    "output_size": [
+      342,
+      533
+    ]
+  },
+  "iron": {
+    "source": "iron_ref.jpg",
+    "box": [
+      258,
+      200,
+      602,
+      860
+    ],
+    "output_size": [
+      344,
+      640
+    ]
+  },
+  "vitamin_c": {
+    "source": "vitamin_c_ref.jpg",
+    "box": [
+      18,
+      65,
+      395,
+      535
+    ],
+    "output_size": [
+      367,
+      409
+    ]
+  },
+  "rbc": {
+    "source": "rbc_ref.jpg",
+    "box": [
+      455,
+      65,
+      830,
+      540
+    ],
+    "output_size": [
+      348,
+      415
+    ]
+  }
+}

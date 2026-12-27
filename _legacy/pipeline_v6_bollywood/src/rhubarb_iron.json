@@ -1,0 +1,368 @@
+{
+  "metadata": {
+    "provider": "gemini+edge-fallback",
+    "character": "iron"
+  },
+  "mouthCues": [
+    {
+      "start": 5.16,
+      "end": 5.2,
+      "value": "B"
+    },
+    {
+      "start": 5.2,
+      "end": 5.24,
+      "value": "E"
+    },
+    {
+      "start": 5.24,
+      "end": 5.31,
+      "value": "F"
+    },
+    {
+      "start": 5.31,
+      "end": 5.38,
+      "value": "C"
+    },
+    {
+      "start": 5.38,
+      "end": 5.45,
+      "value": "B"
+    },
+    {
+      "start": 5.45,
+      "end": 5.59,
+      "value": "C"
+    },
+    {
+      "start": 5.59,
+      "end": 5.87,
+      "value": "B"
+    },
+    {
+      "start": 5.87,
+      "end": 5.95,
+      "value": "A"
+    },
+    {
+      "start": 5.95,
+      "end": 6.13,
+      "value": "D"
+    },
+    {
+      "start": 6.13,
+      "end": 6.27,
+      "value": "C"
+    },
+    {
+      "start": 6.27,
+      "end": 6.83,
+      "value": "B"
+    },
+    {
+      "start": 6.83,
+      "end": 6.97,
+      "value": "C"
+    },
+    {
+      "start": 6.97,
+      "end": 7.04,
+      "value": "E"
+    },
+    {
+      "start": 7.04,
+      "end": 7.12,
+      "value": "A"
+    },
+    {
+      "start": 7.12,
+      "end": 7.17,
+      "value": "D"
+    },
+    {
+      "start": 7.17,
+      "end": 7.42,
+      "value": "F"
+    },
+    {
+      "start": 7.42,
+      "end": 7.49,
+      "value": "B"
+    },
+    {
+      "start": 7.49,
+      "end": 7.7,
+      "value": "C"
+    },
+    {
+      "start": 7.7,
+      "end": 7.84,
+      "value": "B"
+    },
+    {
+      "start": 7.84,
+      "end": 7.97,
+      "value": "A"
+    },
+    {
+      "start": 7.97,
+      "end": 8.02,
+      "value": "F"
+    },
+    {
+      "start": 8.02,
+      "end": 8.21,
+      "value": "B"
+    },
+    {
+      "start": 8.21,
+      "end": 8.29,
+      "value": "A"
+    },
+    {
+      "start": 8.29,
+      "end": 8.43,
+      "value": "D"
+    },
+    {
+      "start": 8.43,
+      "end": 8.49,
+      "value": "C"
+    },
+    {
+      "start": 8.49,
+      "end": 8.57,
+      "value": "A"
+    },
+    {
+      "start": 8.57,
+      "end": 8.64,
+      "value": "F"
+    },
+    {
+      "start": 8.64,
+      "end": 8.7,
+      "value": "C"
+    },
+    {
+      "start": 8.7,
+      "end": 8.78,
+      "value": "A"
+    },
+    {
+      "start": 8.78,
+      "end": 8.89,
+      "value": "F"
+    },
+    {
+      "start": 8.89,
+      "end": 9.03,
+      "value": "C"
+    },
+    {
+      "start": 9.03,
+      "end": 9.24,
+      "value": "B"
+    },
+    {
+      "start": 9.24,
+      "end": 9.25,
+      "value": "X"
+    },
+    {
+      "start": 19.468,
+      "end": 19.508,
+      "value": "B"
+    },
+    {
+      "start": 19.508,
+      "end": 19.538,
+      "value": "A"
+    },
+    {
+      "start": 19.538,
+      "end": 19.758,
+      "value": "B"
+    },
+    {
+      "start": 19.758,
+      "end": 19.898,
+      "value": "H"
+    },
+    {
+      "start": 19.898,
+      "end": 19.968,
+      "value": "C"
+    },
+    {
+      "start": 19.968,
+      "end": 20.038,
+      "value": "B"
+    },
+    {
+      "start": 20.038,
+      "end": 20.108,
+      "value": "G"
+    },
+    {
+      "start": 20.108,
+      "end": 20.208,
+      "value": "A"
+    },
+    {
+      "start": 20.208,
+      "end": 20.748,
+      "value": "C"
+    },
+    {
+      "start": 20.748,
+      "end": 20.818,
+      "value": "B"
+    },
+    {
+      "start": 20.818,
+      "end": 20.958,
+      "value": "E"
+    },
+    {
+      "start": 20.958,
+      "end": 21.058,
+      "value": "A"
+    },
+    {
+      "start": 21.058,
+      "end": 21.108,
+      "value": "B"
+    },
+    {
+      "start": 21.108,
+      "end": 21.428,
+      "value": "C"
+    },
+    {
+      "start": 21.428,
+      "end": 21.498,
+      "value": "B"
+    },
+    {
+      "start": 21.498,
+      "end": 22.298,
+      "value": "X"
+    },
+    {
+      "start": 22.298,
+      "end": 22.358,
+      "value": "B"
+    },
+    {
+      "start": 22.358,
+      "end": 22.418,
+      "value": "E"
+    },
+    {
+      "start": 22.418,
+      "end": 22.558,
+      "value": "B"
+    },
+    {
+      "start": 22.558,
+      "end": 22.568,
+      "value": "X"
+    },
+    {
+      "start": 33.16,
+      "end": 33.3,
+      "value": "D"
+    },
+    {
+      "start": 33.3,
+      "end": 33.58,
+      "value": "F"
+    },
+    {
+      "start": 33.58,
+      "end": 33.65,
+      "value": "B"
+    },
+    {
+      "start": 33.65,
+      "end": 33.79,
+      "value": "C"
+    },
+    {
+      "start": 33.79,
+      "end": 34.21,
+      "value": "B"
+    },
+    {
+      "start": 34.21,
+      "end": 34.35,
+      "value": "C"
+    },
+    {
+      "start": 34.35,
+      "end": 34.56,
+      "value": "B"
+    },
+    {
+      "start": 34.56,
+      "end": 34.71,
+      "value": "A"
+    },
+    {
+      "start": 34.71,
+      "end": 34.75,
+      "value": "B"
+    },
+    {
+      "start": 34.75,
+      "end": 34.83,
+      "value": "A"
+    },
+    {
+      "start": 34.83,
+      "end": 34.96,
+      "value": "C"
+    },
+    {
+      "start": 34.96,
+      "end": 35.1,
+      "value": "B"
+    },
+    {
+      "start": 35.1,
+      "end": 35.24,
+      "value": "F"
+    },
+    {
+      "start": 35.24,
+      "end": 35.32,
+      "value": "A"
+    },
+    {
+      "start": 35.32,
+      "end": 35.43,
+      "value": "D"
+    },
+    {
+      "start": 35.43,
+      "end": 35.71,
+      "value": "B"
+    },
+    {
+      "start": 35.71,
+      "end": 35.85,
+      "value": "C"
+    },
+    {
+      "start": 35.85,
+      "end": 35.92,
+      "value": "B"
+    },
+    {
+      "start": 35.92,
+      "end": 35.93,
+      "value": "X"
+    }
+  ]
+}

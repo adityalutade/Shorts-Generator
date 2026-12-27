@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/audio/clips/line_00_chai.wav",
+    "duration": 0.61
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.05, "value": "B" },
+    { "start": 0.05, "end": 0.10, "value": "E" },
+    { "start": 0.10, "end": 0.17, "value": "B" },
+    { "start": 0.17, "end": 0.24, "value": "E" },
+    { "start": 0.24, "end": 0.31, "value": "C" },
+    { "start": 0.31, "end": 0.59, "value": "B" },
+    { "start": 0.59, "end": 0.61, "value": "X" }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "series": "Chai vs Iron: The Food Fight Nobody Asked For!",
+  "bible_version": "6.0",
+  "style_anchor": "Premium 3D animated movie aesthetic (Pixar-style), slightly exaggerated proportions, large expressive eyes, movable eyebrows, highly flexible mouths, cinematic lighting, vibrant colors, rich contrast, 9:16 vertical frame",
+  "science_guardrails": [
+    "Chai reduces/slows non-heme iron absorption due to tannins and polyphenols.",
+    "NEVER depict Chai destroying iron, blocking blood vessels, or causing instant anemia.",
+    "Keep Iron (dietary non-heme iron) visually and conceptually distinct from RBC (red blood cell).",
+    "ICMR-NIN dietary guidance: avoid tea/coffee for ~1 hour before and after meals; Vitamin C boosts non-heme iron uptake."
+  ],
+  "characters": {
+    "chai": {
+      "role": "Overconfident troublemaker / villain",
+      "reference_image": "references/chai_ref.jpg",
+      "appearance": "Transparent ribbed cutting-chai glass filled with rich amber-brown tea, subtle rising steam, oversized glossy black sunglasses, thick expressive eyebrows, cheeky grin, tiny cartoon arms and legs, brown sneakers, gold wristwatch on left wrist.",
+      "personality": "Overconfident, sarcastic, dramatic, slightly mischievous.",
+      "movement": "Swagger walk, sunglasses adjustment, smug dance, exaggerated villain poses.",
+      "voice": "Deep, playful male voice with Mumbai tapori-style delivery.",
+      "catchphrase": "Apun ke aage sab fika hai!",
+      "ui": {
+        "name": "CHAI",
+        "color": "#F59E0B",
+        "bg": "rgba(120, 53, 15, 0.92)"
+      },
+      "voice_lock": {
+        "gemini_model": "gemini-2.5-flash-preview-tts",
+        "gemini_voice": "Algenib",
+        "temperature": 0.95,
+        "acting_prompt": "Deep, playful, overconfident Mumbai tapori villain male voice, cheeky smirk, punchy Bollywood delivery"
+      },
+      "visual_tokens": {
+        "glassColor": "#f8fcff",
+        "teaColor": "#c2631e",
+        "teaEmissive": "#9a3412",
+        "frothColor": "#f7dfc2",
+        "shadesColor": "#060b18",
+        "sneakerColor": "#78350f",
+        "watchGoldColor": "#facc15",
+        "limbColor": "#9a3412",
+        "gloveColor": "#f8fafc",
+        "safeClearanceRadius": 0.80
+      }
+    },
+    "iron": {
+      "role": "Frustrated hardworking hero / underdog",
+      "reference_image": "references/storyboard_pack.jpg",
+      "appearance": "Compact shiny silver-steel metallic iron nugget with slightly muscular body, bold Fe emblem on chest, reddish-brown metallic gloves and boots, grey cape, thick furrowed eyebrows, expressive eyes.",
+      "personality": "Hardworking, sincere, easily irritated, lovable.",
+      "movement": "Struggles pushing glowing OXYGEN crate, gets interrupted, facepalms, throws tantrums, heroic poses.",
+      "voice": "Energetic male voice, slightly frustrated and relatable.",
+      "catchphrase": "Bhai, mujhe bhi kaam karne de!",
+      "ui": {
+        "name": "IRON",
+        "color": "#CBD5E1",
+        "bg": "rgba(51, 65, 85, 0.92)"
+      },
+      "voice_lock": {
+        "gemini_model": "gemini-2.5-flash-preview-tts",
+        "gemini_voice": "Puck",
+        "temperature": 0.95,
+        "acting_prompt": "Energetic, slightly frustrated, relatable hardworking underdog male voice, comical exasperation"
+      },
+      "visual_tokens": {
+        "bodyColor": "#94a3b8",
+        "bodyMetalness": 0.80,
+        "bodyRoughness": 0.30,
+        "gloveBootColor": "#9a3412",
+        "capeColor": "#64748b",
+        "crateAccentColor": "#38bdf8",
+        "eyeColor": "#ffffff",
+        "browColor": "#1e293b",
+        "lipColor": "#1e293b",
+        "safeClearanceRadius": 0.78
+      }
+    },
+    "vitamin_c": {
+      "role": "Dramatic Bollywood superhero / rescuer",
+      "reference_image": "references/update_brief.png",
+      "appearance": "Bright yellow dimpled lemon character with glossy green superhero cape, green boots and gloves, green leaf stem on head, subtle C emblem on chest, confident heroic smile.",
+      "personality": "Overdramatic, energetic, confident, grand entrances.",
+      "movement": "3-point superhero landing, cape billowing, spinning entrance, exaggerated victory poses.",
+      "voice": "High-energy male or female voice with superhero delivery (keep grammar consistent with chosen voice).",
+      "catchphrase": "Vitamin C ki entry ho gayi, boss!",
+      "ui": {
+        "name": "VITAMIN C",
+        "color": "#FFD43B",
+        "bg": "rgba(21, 128, 61, 0.92)"
+      },
+      "voice_lock": {
+        "gemini_model": "gemini-2.5-flash-preview-tts",
+        "gemini_voice": "Zephyr",
+        "temperature": 0.95,
+        "acting_prompt": "High-energy, dramatic, charismatic Bollywood superhero voice, upbeat and confident"
+      },
+      "visual_tokens": {
+        "bodyColor": "#facc15",
+        "capeColor": "#16a34a",
+        "bootGloveColor": "#15803d",
+        "leafColor": "#22c55e",
+        "emblemBgColor": "#16a34a",
+        "emblemFgColor": "#fef08a",
+        "lipColor": "#422006",
+        "safeClearanceRadius": 0.80
+      }
+    },
+    "rbc": {
+      "role": "Confused comic-relief sidekick",
+      "reference_image": "references/storyboard_pack.jpg",
+      "appearance": "Plump round crimson-red biconcave disc with glossy subsurface shading, big wide clueless eyes, expressive brows, tiny red arms and legs, small clipboard in hand.",
+      "personality": "Slightly clueless, asks the audience's questions, deadpan reactions.",
+      "movement": "Head scratching, blank stares, foot tapping by empty conveyor slot.",
+      "voice": "Light, curious, slightly confused voice.",
+      "note": "Distinct from Iron; Iron = dietary iron, RBC = red blood cell.",
+      "ui": {
+        "name": "RBC",
+        "color": "#FB7185",
+        "bg": "rgba(159, 18, 57, 0.92)"
+      },
+      "voice_lock": {
+        "gemini_model": "gemini-2.5-flash-preview-tts",
+        "gemini_voice": "Aoede",
+        "temperature": 0.90,
+        "acting_prompt": "Light, curious, slightly clueless deadpan comic sidekick voice"
+      },
+      "visual_tokens": {
+        "bodyColor": "#dc2626",
+        "bodyEmissive": "#7f1d1d",
+        "clearcoat": 0.55,
+        "clipboardColor": "#cbd5e1",
+        "lipColor": "#450a0a",
+        "safeClearanceRadius": 0.78
+      }
+    }
+  }
+}

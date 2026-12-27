@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/pipeline_v7_comedy/audio/clips/line_08_s5_chai.wav",
+    "duration": 1.47
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.06, "value": "B" },
+    { "start": 0.06, "end": 0.11, "value": "C" },
+    { "start": 0.11, "end": 0.19, "value": "A" },
+    { "start": 0.19, "end": 0.28, "value": "D" },
+    { "start": 0.28, "end": 0.36, "value": "A" },
+    { "start": 0.36, "end": 0.56, "value": "F" },
+    { "start": 0.56, "end": 0.64, "value": "A" },
+    { "start": 0.64, "end": 0.80, "value": "B" },
+    { "start": 0.80, "end": 0.88, "value": "A" },
+    { "start": 0.88, "end": 0.97, "value": "C" },
+    { "start": 0.97, "end": 1.04, "value": "F" },
+    { "start": 1.04, "end": 1.11, "value": "C" },
+    { "start": 1.11, "end": 1.46, "value": "B" },
+    { "start": 1.46, "end": 1.47, "value": "X" }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "char_id": "iron",
+  "display_name": "Iron",
+  "role": "Hardworking underdog hero (dietary non-heme iron)",
+  "locked": true,
+  "asset_type": "layered_25d",
+  "supported_upgrade_asset_type": "glb_3d",
+  "reference_images": [
+    "cast/iron/references/turnaround_sheet.jpg",
+    "cast/_master/cast_lineup_master.jpg"
+  ],
+  "relative_height_ratio": 0.86,
+  "speaker_pill_color": "#475569",
+  "appearance": "Stocky polished silver metallic iron nugget with flush dome rivets, bold gold Fe emblem on chest, reddish-brown metallic gloves and boots, short grey cape, thick furrowed annoyed eyebrows, arms-crossed or O2-pushing poses.",
+  "personality": "Hardworking, sincere, easily irritated, relatable underdog.",
+  "catchphrase_hi": "Bhai, kaam karne de yaar!",
+  "catchphrase_en": "Bro, let me do my job!",
+  "distinct_from": "rbc",
+  "mouth_set": "rhubarb_GHX_shape_keys_or_swaps",
+  "silence_shape": "X",
+  "voice": {
+    "archetype": "Energetic, slightly raspy relatable male (mid 20s)",
+    "delivery": "Fast, overworked, exasperated, sudden comic snap on punchlines",
+    "hindi_grammar": "male",
+    "seed_clip_hi": "cast/iron/voice/voice_seed_hi.wav",
+    "seed_clip_en": "cast/iron/voice/voice_seed_en.wav",
+    "tts_backend_hi": "IndicF5 (MIT) / Indic Parler-TTS (Apache 2.0)",
+    "tts_backend_en": "Kokoro-82M (Apache 2.0) / Piper (MIT)",
+    "ffmpeg_signature_preset": {
+      "pitch_semitones_approx": 0.0,
+      "eq_boost": "crisp mid-presence ~2.5 kHz",
+      "compression": "moderate tight",
+      "tempo": 1.04,
+      "note": "Starting point; tune by ear on first voice test and lock seed WAV."
+    }
+  }
+}

@@ -1,0 +1,438 @@
+{
+  "metadata": {
+    "provider": "gemini+edge-fallback",
+    "character": "chai"
+  },
+  "mouthCues": [
+    {
+      "start": 0.55,
+      "end": 0.6,
+      "value": "B"
+    },
+    {
+      "start": 0.6,
+      "end": 0.72,
+      "value": "H"
+    },
+    {
+      "start": 0.72,
+      "end": 0.79,
+      "value": "C"
+    },
+    {
+      "start": 0.79,
+      "end": 1.14,
+      "value": "B"
+    },
+    {
+      "start": 1.14,
+      "end": 1.21,
+      "value": "C"
+    },
+    {
+      "start": 1.21,
+      "end": 1.31,
+      "value": "A"
+    },
+    {
+      "start": 1.31,
+      "end": 1.39,
+      "value": "B"
+    },
+    {
+      "start": 1.39,
+      "end": 1.6,
+      "value": "F"
+    },
+    {
+      "start": 1.6,
+      "end": 1.67,
+      "value": "B"
+    },
+    {
+      "start": 1.67,
+      "end": 1.81,
+      "value": "E"
+    },
+    {
+      "start": 1.81,
+      "end": 1.88,
+      "value": "C"
+    },
+    {
+      "start": 1.88,
+      "end": 1.99,
+      "value": "A"
+    },
+    {
+      "start": 1.99,
+      "end": 2.04,
+      "value": "E"
+    },
+    {
+      "start": 2.04,
+      "end": 2.09,
+      "value": "B"
+    },
+    {
+      "start": 2.09,
+      "end": 2.16,
+      "value": "C"
+    },
+    {
+      "start": 2.16,
+      "end": 2.44,
+      "value": "B"
+    },
+    {
+      "start": 2.44,
+      "end": 2.51,
+      "value": "F"
+    },
+    {
+      "start": 2.51,
+      "end": 2.58,
+      "value": "C"
+    },
+    {
+      "start": 2.58,
+      "end": 2.72,
+      "value": "B"
+    },
+    {
+      "start": 2.72,
+      "end": 2.79,
+      "value": "C"
+    },
+    {
+      "start": 2.79,
+      "end": 2.86,
+      "value": "E"
+    },
+    {
+      "start": 2.86,
+      "end": 3.07,
+      "value": "B"
+    },
+    {
+      "start": 3.07,
+      "end": 3.21,
+      "value": "D"
+    },
+    {
+      "start": 3.21,
+      "end": 3.28,
+      "value": "B"
+    },
+    {
+      "start": 3.28,
+      "end": 3.35,
+      "value": "A"
+    },
+    {
+      "start": 3.35,
+      "end": 3.52,
+      "value": "B"
+    },
+    {
+      "start": 3.52,
+      "end": 3.59,
+      "value": "C"
+    },
+    {
+      "start": 3.59,
+      "end": 3.94,
+      "value": "B"
+    },
+    {
+      "start": 3.94,
+      "end": 4.03,
+      "value": "A"
+    },
+    {
+      "start": 4.03,
+      "end": 4.22,
+      "value": "B"
+    },
+    {
+      "start": 4.22,
+      "end": 4.43,
+      "value": "C"
+    },
+    {
+      "start": 4.43,
+      "end": 4.5,
+      "value": "B"
+    },
+    {
+      "start": 4.5,
+      "end": 4.64,
+      "value": "C"
+    },
+    {
+      "start": 4.64,
+      "end": 4.71,
+      "value": "B"
+    },
+    {
+      "start": 4.71,
+      "end": 4.72,
+      "value": "X"
+    },
+    {
+      "start": 9.3957,
+      "end": 9.8457,
+      "value": "B"
+    },
+    {
+      "start": 9.8457,
+      "end": 9.9157,
+      "value": "H"
+    },
+    {
+      "start": 9.9157,
+      "end": 10.0557,
+      "value": "D"
+    },
+    {
+      "start": 10.0557,
+      "end": 10.5457,
+      "value": "B"
+    },
+    {
+      "start": 10.5457,
+      "end": 10.7357,
+      "value": "D"
+    },
+    {
+      "start": 10.7357,
+      "end": 10.7857,
+      "value": "C"
+    },
+    {
+      "start": 10.7857,
+      "end": 11.0357,
+      "value": "B"
+    },
+    {
+      "start": 11.0357,
+      "end": 11.1157,
+      "value": "A"
+    },
+    {
+      "start": 11.1157,
+      "end": 11.1757,
+      "value": "B"
+    },
+    {
+      "start": 11.1757,
+      "end": 11.2957,
+      "value": "E"
+    },
+    {
+      "start": 11.2957,
+      "end": 11.5257,
+      "value": "B"
+    },
+    {
+      "start": 11.5257,
+      "end": 11.5457,
+      "value": "A"
+    },
+    {
+      "start": 11.5457,
+      "end": 11.6057,
+      "value": "B"
+    },
+    {
+      "start": 11.6057,
+      "end": 11.6557,
+      "value": "A"
+    },
+    {
+      "start": 11.6557,
+      "end": 11.9457,
+      "value": "B"
+    },
+    {
+      "start": 11.9457,
+      "end": 11.9557,
+      "value": "X"
+    },
+    {
+      "start": 29.8896,
+      "end": 29.9796,
+      "value": "B"
+    },
+    {
+      "start": 29.9796,
+      "end": 30.0596,
+      "value": "A"
+    },
+    {
+      "start": 30.0596,
+      "end": 30.2696,
+      "value": "F"
+    },
+    {
+      "start": 30.2696,
+      "end": 30.6196,
+      "value": "B"
+    },
+    {
+      "start": 30.6196,
+      "end": 30.8296,
+      "value": "C"
+    },
+    {
+      "start": 30.8296,
+      "end": 31.0496,
+      "value": "B"
+    },
+    {
+      "start": 31.0496,
+      "end": 31.1296,
+      "value": "A"
+    },
+    {
+      "start": 31.1296,
+      "end": 31.2996,
+      "value": "C"
+    },
+    {
+      "start": 31.2996,
+      "end": 31.4396,
+      "value": "B"
+    },
+    {
+      "start": 31.4396,
+      "end": 31.4496,
+      "value": "X"
+    },
+    {
+      "start": 36.0734,
+      "end": 36.1334,
+      "value": "B"
+    },
+    {
+      "start": 36.1334,
+      "end": 36.1934,
+      "value": "C"
+    },
+    {
+      "start": 36.1934,
+      "end": 36.2634,
+      "value": "B"
+    },
+    {
+      "start": 36.2634,
+      "end": 36.4734,
+      "value": "D"
+    },
+    {
+      "start": 36.4734,
+      "end": 36.6134,
+      "value": "B"
+    },
+    {
+      "start": 36.6134,
+      "end": 36.6934,
+      "value": "A"
+    },
+    {
+      "start": 36.6934,
+      "end": 36.8634,
+      "value": "D"
+    },
+    {
+      "start": 36.8634,
+      "end": 36.9434,
+      "value": "C"
+    },
+    {
+      "start": 36.9434,
+      "end": 37.0134,
+      "value": "G"
+    },
+    {
+      "start": 37.0134,
+      "end": 37.1534,
+      "value": "B"
+    },
+    {
+      "start": 37.1534,
+      "end": 37.2334,
+      "value": "A"
+    },
+    {
+      "start": 37.2334,
+      "end": 37.3134,
+      "value": "C"
+    },
+    {
+      "start": 37.3134,
+      "end": 37.3834,
+      "value": "B"
+    },
+    {
+      "start": 37.3834,
+      "end": 37.5934,
+      "value": "C"
+    },
+    {
+      "start": 37.5934,
+      "end": 37.8434,
+      "value": "B"
+    },
+    {
+      "start": 37.8434,
+      "end": 37.8834,
+      "value": "E"
+    },
+    {
+      "start": 37.8834,
+      "end": 37.9634,
+      "value": "A"
+    },
+    {
+      "start": 37.9634,
+      "end": 38.2234,
+      "value": "C"
+    },
+    {
+      "start": 38.2234,
+      "end": 38.3634,
+      "value": "B"
+    },
+    {
+      "start": 38.3634,
+      "end": 38.4334,
+      "value": "C"
+    },
+    {
+      "start": 38.4334,
+      "end": 38.5034,
+      "value": "B"
+    },
+    {
+      "start": 38.5034,
+      "end": 38.6434,
+      "value": "C"
+    },
+    {
+      "start": 38.6434,
+      "end": 38.7234,
+      "value": "A"
+    },
+    {
+      "start": 38.7234,
+      "end": 38.9234,
+      "value": "B"
+    },
+    {
+      "start": 38.9234,
+      "end": 38.9334,
+      "value": "X"
+    }
+  ]
+}

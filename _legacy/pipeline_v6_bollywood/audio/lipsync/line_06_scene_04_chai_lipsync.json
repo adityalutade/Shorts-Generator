@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/pipeline_v6_bollywood/audio/clips/line_06_scene_04_chai.wav",
+    "duration": 1.56
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.09, "value": "B" },
+    { "start": 0.09, "end": 0.17, "value": "A" },
+    { "start": 0.17, "end": 0.38, "value": "F" },
+    { "start": 0.38, "end": 0.73, "value": "B" },
+    { "start": 0.73, "end": 0.94, "value": "C" },
+    { "start": 0.94, "end": 1.16, "value": "B" },
+    { "start": 1.16, "end": 1.24, "value": "A" },
+    { "start": 1.24, "end": 1.41, "value": "C" },
+    { "start": 1.41, "end": 1.55, "value": "B" },
+    { "start": 1.55, "end": 1.56, "value": "X" }
+  ]
+}

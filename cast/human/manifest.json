@@ -1,0 +1,33 @@
+{
+  "char_id": "human",
+  "display_name": "Human Host",
+  "role": "Recurring everyday human intake character",
+  "locked": true,
+  "asset_type": "layered_25d",
+  "supported_upgrade_asset_type": "mpfb2_or_glb_3d",
+  "reference_images": [
+    "cast/human/references/turnaround_sheet.jpg",
+    "environments/ep01_chai_vs_iron/scene1_human_intake.jpg"
+  ],
+  "relative_height_ratio": 1.0,
+  "speaker_pill_color": "#1E3A8A",
+  "appearance": "Early-20s relatable young man, fair lightly tanned skin, neat short dark brown hair, clean-shaven face, thin dark-rimmed casual glasses, grounded natural human proportions, navy blue crew-neck T-shirt, classic blue jeans, casual white sneakers.",
+  "personality": "Chill, everyday relatable guy reacting to food habits.",
+  "mouth_set": "optional_silent_or_rhubarb",
+  "silence_shape": "X",
+  "voice": {
+    "archetype": "Natural, chill early-20s everyday guy",
+    "delivery": "Casual narration/reactions only when needed outside the body",
+    "hindi_grammar": "male",
+    "seed_clip_hi": "cast/human/voice/voice_seed_hi.wav",
+    "seed_clip_en": "cast/human/voice/voice_seed_en.wav",
+    "tts_backend_hi": "IndicF5 (MIT) / Indic Parler-TTS (Apache 2.0)",
+    "tts_backend_en": "Kokoro-82M (Apache 2.0) / Piper (MIT)",
+    "ffmpeg_signature_preset": {
+      "pitch_semitones_approx": 0.0,
+      "eq_boost": "clean flat broadcast EQ",
+      "tempo": 1.0,
+      "note": "Target -14 LUFS."
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "provider": "gemini",
+    "character": "chai"
+  },
+  "mouthCues": [
+    {
+      "start": 4.4313,
+      "end": 4.5513,
+      "value": "B"
+    },
+    {
+      "start": 4.5513,
+      "end": 4.6913,
+      "value": "C"
+    },
+    {
+      "start": 4.6913,
+      "end": 4.9013,
+      "value": "B"
+    },
+    {
+      "start": 4.9013,
+      "end": 4.9813,
+      "value": "A"
+    },
+    {
+      "start": 4.9813,
+      "end": 5.2013,
+      "value": "E"
+    },
+    {
+      "start": 5.2013,
+      "end": 5.4113,
+      "value": "B"
+    },
+    {
+      "start": 5.4113,
+      "end": 5.5513,
+      "value": "G"
+    },
+    {
+      "start": 5.5513,
+      "end": 5.6213,
+      "value": "C"
+    },
+    {
+      "start": 5.6213,
+      "end": 5.8313,
+      "value": "E"
+    },
+    {
+      "start": 5.8313,
+      "end": 5.9113,
+      "value": "A"
+    },
+    {
+      "start": 5.9113,
+      "end": 6.2113,
+      "value": "B"
+    },
+    {
+      "start": 6.2113,
+      "end": 6.2913,
+      "value": "A"
+    },
+    {
+      "start": 6.2913,
+      "end": 6.3613,
+      "value": "C"
+    },
+    {
+      "start": 6.3613,
+      "end": 6.4813,
+      "value": "B"
+    },
+    {
+      "start": 6.4813,
+      "end": 6.6813,
+      "value": "C"
+    },
+    {
+      "start": 6.6813,
+      "end": 6.8213,
+      "value": "B"
+    },
+    {
+      "start": 6.8213,
+      "end": 6.9013,
+      "value": "A"
+    },
+    {
+      "start": 6.9013,
+      "end": 6.9713,
+      "value": "B"
+    },
+    {
+      "start": 6.9713,
+      "end": 7.0413,
+      "value": "F"
+    },
+    {
+      "start": 7.0413,
+      "end": 7.1213,
+      "value": "A"
+    },
+    {
+      "start": 7.1213,
+      "end": 7.2113,
+      "value": "C"
+    },
+    {
+      "start": 7.2113,
+      "end": 7.4213,
+      "value": "B"
+    },
+    {
+      "start": 7.4213,
+      "end": 7.6213,
+      "value": "X"
+    },
+    {
+      "start": 7.6213,
+      "end": 7.7513,
+      "value": "B"
+    },
+    {
+      "start": 7.7513,
+      "end": 7.8313,
+      "value": "A"
+    },
+    {
+      "start": 7.8313,
+      "end": 8.0213,
+      "value": "B"
+    },
+    {
+      "start": 8.0213,
+      "end": 8.1013,
+      "value": "A"
+    },
+    {
+      "start": 8.1013,
+      "end": 8.2113,
+      "value": "C"
+    },
+    {
+      "start": 8.2113,
+      "end": 8.2813,
+      "value": "B"
+    },
+    {
+      "start": 8.2813,
+      "end": 8.3913,
+      "value": "A"
+    },
+    {
+      "start": 8.3913,
+      "end": 8.4613,
+      "value": "B"
+    },
+    {
+      "start": 8.4613,
+      "end": 8.6013,
+      "value": "C"
+    },
+    {
+      "start": 8.6013,
+      "end": 8.8113,
+      "value": "E"
+    },
+    {
+      "start": 8.8113,
+      "end": 8.8913,
+      "value": "A"
+    },
+    {
+      "start": 8.8913,
+      "end": 9.0713,
+      "value": "B"
+    },
+    {
+      "start": 9.0713,
+      "end": 9.1513,
+      "value": "A"
+    },
+    {
+      "start": 9.1513,
+      "end": 9.2213,
+      "value": "C"
+    },
+    {
+      "start": 9.2213,
+      "end": 9.4313,
+      "value": "B"
+    },
+    {
+      "start": 9.4313,
+      "end": 9.5113,
+      "value": "A"
+    },
+    {
+      "start": 9.5113,
+      "end": 9.6713,
+      "value": "C"
+    },
+    {
+      "start": 9.6713,
+      "end": 9.9513,
+      "value": "B"
+    },
+    {
+      "start": 9.9513,
+      "end": 10.0313,
+      "value": "A"
+    },
+    {
+      "start": 10.0313,
+      "end": 10.1713,
+      "value": "C"
+    },
+    {
+      "start": 10.1713,
+      "end": 10.3813,
+      "value": "B"
+    },
+    {
+      "start": 10.3813,
+      "end": 10.3913,
+      "value": "X"
+    }
+  ]
+}

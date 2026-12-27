@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "project_scope": "9x16_bollywood_food_science_comedy_shorts_only",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "9:16",
+    "fps": 30
+  },
+  "shorts_ui_safe_zone_px": {
+    "top": 180,
+    "bottom": 360,
+    "left": 70,
+    "right": 170
+  },
+  "typography": {
+    "primary_latin_hinglish": "Baloo 2 ExtraBold",
+    "fallback_devanagari_internal_only": "Noto Sans Devanagari",
+    "hi_export_caption_script": "roman_hinglish_only",
+    "allow_devanagari_on_screen": false,
+    "prevent_orphan_words": true
+  },
+  "audio_targets": {
+    "dialogue_lufs": -14.0,
+    "dialogue_peak_db": -2.0,
+    "bgm_base_db": -20.0,
+    "bgm_sidechain_duck": true,
+    "sfx_db": -12.0,
+    "max_interline_pause_sec": 0.15,
+    "trim_silence": true
+  },
+  "rendering_stack": {
+    "license_policy": "OSI_open_source_and_CC0_only",
+    "engine_3d_25d": "Blender (GPL)",
+    "lip_sync": "Rhubarb Lip Sync CLI (MIT) phonetic mode -> Shape Keys / mouth swaps",
+    "overlays": "Python Pillow/CairoSVG RGBA PNGs + ASS subtitles via FFmpeg libass",
+    "no_remotion_no_paid_apis": true
+  },
+  "bilingual_mode": {
+    "enabled": true,
+    "exports": [
+      "hi",
+      "en"
+    ],
+    "lip_sync_strategy": "true_dual_lipsync",
+    "language_neutral_3d_sets": true
+  },
+  "anti_template_rules": {
+    "no_repeat_camera_framing_back_to_back": true,
+    "rotate_hook_types": [
+      "human_intake",
+      "mid_argument",
+      "freeze_frame_meme",
+      "villain_walk"
+    ],
+    "require_silent_reaction_beat": true,
+    "silent_reaction_range_sec": [
+      0.8,
+      1.2
+    ]
+  }
+}

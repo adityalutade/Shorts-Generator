@@ -1,0 +1,146 @@
+{
+  "episode_id": "ep01_chai_vs_iron",
+  "title": "Chai vs. Iron — Apun Ke Aage Sab Fika Hai!",
+  "aspect_ratio": "9:16",
+  "target_duration_sec": 45,
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "title": "Intake Hook",
+      "time_range": "0:00–0:05",
+      "camera": "Macro close-up on hand lifting steaming kulhad right after dal-roti-palak meal -> fast whip-pan down into translucent cartoon torso cutaway as amber stream splashes into stomach lounge.",
+      "action": "Chai slides into frame on his boots, adjusts oversized black sunglasses with a smug smirk.",
+      "sfx": [
+        "slurp",
+        "whip_whoosh",
+        "brass_sting"
+      ],
+      "on_screen_text": "CHAI vs. IRON ☕",
+      "dialogue": [
+        {
+          "speaker": "chai",
+          "emotion": "cocky_tapori",
+          "caption_text": "Lunch khatam nahi hua aur main entry maar raha hoon! Apun ke aage sab fika hai!",
+          "tts_text": "लंच खत्म नहीं हुआ और मैं एंट्री मार रहा हूँ! अपुन के आगे सब फीका है!"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "title": "The Absorption Gate",
+      "time_range": "0:05–0:14",
+      "camera": "Medium tracking shot following Iron sprinting toward glowing ABSORPTION GATE, quick punch-in on boing recoil.",
+      "action": "Iron pushes a heavy glowing OXYGEN crate. Chai flicks a glowing brown Tannin velvet rope across the doorway — boing! — bouncing Iron flat onto his boots. Chai leans on the rope, grinning.",
+      "sfx": [
+        "boing",
+        "rope_snap"
+      ],
+      "on_screen_text": "Non-Heme Iron Slowed",
+      "science_note": "Depict slowing/blocking non-heme iron absorption, NOT destroying iron.",
+      "dialogue": [
+        {
+          "speaker": "iron",
+          "emotion": "frustrated",
+          "caption_text": "Oye! Har jagah tera hi drama kyun? Bhai, mujhe bhi kaam karne de!",
+          "tts_text": "ओये! हर जगह तेरा ही ड्रामा क्यों? भाई, मुझे भी काम करने दे!"
+        },
+        {
+          "speaker": "chai",
+          "emotion": "teasing_smug",
+          "caption_text": "Tu pehle line mein lag ja, metal ke dabbe!",
+          "tts_text": "तू पहले लाइन में लग जा, मेटल के डब्बे!"
+        }
+      ]
+    },
+    {
+      "scene_id": "transition_02_03",
+      "title": "Zoom-Through Bridge",
+      "time_range": "0:14–0:15",
+      "camera": "Camera shoots past Chai's shoulder straight through the frosted ABSORPTION GATE tunnel along the Z-axis, emerging into the sleek red bloodstream highway.",
+      "action": "No dialogue; quick visual handoff. J-cut conveyor belt hum starts 0.3s before landing in Scene 3.",
+      "sfx": [
+        "zoom_whoosh",
+        "conveyor_hum"
+      ],
+      "dialogue": []
+    },
+    {
+      "scene_id": "scene_03",
+      "title": "RBC Reaction Check",
+      "time_range": "0:15–0:23",
+      "camera": "Deadpan close-up on RBC holding clipboard by empty conveyor slot, quick split-screen/inset pop back to Iron glaring furiously at Chai.",
+      "action": "RBC scratches head with blank stare, looking back up the empty tunnel. Iron snaps in annoyance.",
+      "sfx": [
+        "record_scratch",
+        "awkward_chime"
+      ],
+      "on_screen_text": "Iron ≠ RBC",
+      "dialogue": [
+        {
+          "speaker": "rbc",
+          "emotion": "clueless_curious",
+          "caption_text": "Wait… toh Chai blood block nahi karta, bas entry slow karta hai?",
+          "tts_text": "वेट… तो चाय ब्लड ब्लॉक नहीं करता, बस एंट्री स्लो करता है?"
+        },
+        {
+          "speaker": "iron",
+          "emotion": "snapping_annoyed",
+          "caption_text": "Meri life mein ek hi problem hai... TU!",
+          "tts_text": "मेरी लाइफ में एक ही प्रॉब्लम है... तू!"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "title": "Vitamin C Hero Entry",
+      "time_range": "0:23–0:33",
+      "camera": "Bollywood slow-mo wide shot -> dramatic 3-point landing close-up -> reaction shot of Chai dropping sunglasses in shock.",
+      "action": "Dramatic wind burst hits stomach lounge. Vitamin C drops into a 3-point superhero landing with green cape billowing. A golden citrus spark snaps the tannin rope in half.",
+      "sfx": [
+        "bollywood_dhol",
+        "citrus_zap"
+      ],
+      "on_screen_text": "Vitamin C = Iron Booster",
+      "dialogue": [
+        {
+          "speaker": "vitamin_c",
+          "emotion": "booming_hero",
+          "caption_text": "Bas! Ab hero ki entry hogi! Vitamin C ki entry ho gayi, boss!",
+          "tts_text": "बस! अब हीरो की एंट्री होगी! विटामिन सी की एंट्री हो गई, बॉस!"
+        },
+        {
+          "speaker": "chai",
+          "emotion": "shocked_caught",
+          "caption_text": "Yeh toh cheating hai, bhai!",
+          "tts_text": "ये तो चीटिंग है, भाई!"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "title": "Payoff & Punchline",
+      "time_range": "0:33–0:45",
+      "camera": "Tracking shot as Iron sprints through open gate -> pull back outside to kulhad beside a clock showing 1-HOUR GAP -> subtle freeze-frame & shrug on Chai.",
+      "action": "Iron tosses glowing OXYGEN box toward cheering RBC. Outside, Chai freezes for a beat, checks watch, then shrugs with a cheeky grin.",
+      "sfx": [
+        "victory_ding",
+        "comedy_rimshot"
+      ],
+      "on_screen_text": "ICMR-NIN Tip: 1-Hr Gap (Educational only)",
+      "dialogue": [
+        {
+          "speaker": "iron",
+          "emotion": "triumphant",
+          "caption_text": "Chai chhodni nahi hai, bas timing sudharni hai!",
+          "tts_text": "चाय छोड़नी नहीं है, बस टाइमिंग सुधारनी है!"
+        },
+        {
+          "speaker": "chai",
+          "emotion": "cheeky_wave",
+          "caption_text": "Ek ghante baad milte hain… tab tak share kar de!",
+          "tts_text": "एक घंटे बाद मिलते हैं… तब तक शेयर कर दे!"
+        }
+      ]
+    }
+  ]
+}

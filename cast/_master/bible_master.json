@@ -1,0 +1,20 @@
+{
+  "series": "Bollywood Food & Science Comedy Shorts",
+  "version": "7.0_locked_cast_bilingual",
+  "master_lineup": "cast/_master/cast_lineup_master.jpg",
+  "style_anchor": "Unified 3D Pixar-style animated movie lighting, bright cinematic studio shading, expressive faces, clean silhouettes, language-neutral sets (symbols Fe, C, O2, blank clock only), 9:16 vertical Shorts.",
+  "science_guardrails": [
+    "Chai reduces/slows non-heme iron absorption due to tannins and polyphenols.",
+    "NEVER depict Chai destroying iron, clogging/blocking blood vessels, or causing instant anemia.",
+    "Always keep dietary Iron (Fe nugget) visually and conceptually distinct from RBC (red blood cell).",
+    "Reference ICMR-NIN dietary guidance as educational (~1-hour gap around meals; Vitamin C boosts non-heme iron absorption)."
+  ],
+  "cast_ids": [
+    "chai",
+    "iron",
+    "vitamin_c",
+    "rbc",
+    "human"
+  ],
+  "note_on_sparkle_marks": "Generated environment/frame plates carry a tiny bottom-right sparkle mark tucked inside the Shorts UI corner; optionally mask/inpaint the bottom-right ~90x90px region during plate prep."
+}

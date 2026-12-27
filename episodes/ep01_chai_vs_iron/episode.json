@@ -1,0 +1,384 @@
+{
+  "episode_id": "ep01_chai_vs_iron",
+  "title": {
+    "hi": "Chai vs. Iron — Apun Ke Aage Sab Fika Hai!",
+    "en": "Chai vs. Iron — Nobody Outshines the King!"
+  },
+  "theme": "masala_clash",
+  "hook_type": "human_intake",
+  "aspect_ratio": "9:16",
+  "fps": 30,
+  "approx_duration_sec": 39,
+  "exports": {
+    "hi": {
+      "output_file": "output/ep01_chai_vs_iron_hi.mp4",
+      "caption_script": "roman_hinglish_only",
+      "allow_devanagari_on_screen": false,
+      "tts_uses_hidden_devanagari": true
+    },
+    "en": {
+      "output_file": "output/ep01_chai_vs_iron_en.mp4",
+      "caption_script": "english"
+    }
+  },
+  "lip_sync": {
+    "strategy": "true_dual_lipsync",
+    "tool": "rhubarb_cli_phonetic",
+    "note": "Identical camera, lighting, and body animation for hi and en; swap Rhubarb mouth Shape Keys/planes per language. Final cut timestamps snap to actual generated WAV lengths."
+  },
+  "science_guardrails": [
+    "Chai reduces/slows non-heme iron absorption due to tannins and polyphenols.",
+    "NEVER depict Chai destroying iron, clogging/blocking blood vessels, or causing instant anemia.",
+    "Always keep dietary Iron (Fe nugget) visually and conceptually distinct from RBC (red blood cell).",
+    "Reference ICMR-NIN dietary guidance as educational (~1-hour gap around meals; Vitamin C boosts non-heme iron absorption)."
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "title": "Intake Hook",
+      "approx_time_range": "0:00-0:05",
+      "environment_plates": [
+        "environments/ep01_chai_vs_iron/scene1_human_intake.jpg",
+        "environments/ep01_chai_vs_iron/env_stomach_lounge.jpg"
+      ],
+      "camera": "Start on locked human plate (glasses + navy tee + thali); animate glowing amber stream along esophagus curve from lips to stomach (0.0-3.2s) + subtle rising steam; ease-in zoom into glowing stomach chamber (1.0x -> 3.2x) dissolving smoothly into Stomach Lounge where Chai slides in adjusting curved Wayfarers.",
+      "beats": [
+        {
+          "beat_id": "scene_01a",
+          "seed_plate": "environments/ep01_chai_vs_iron/scene1_human_intake.jpg",
+          "zoom": 1.04,
+          "prompt": "Subtle grounded 3D animation, steady camera gently pushing toward chest. Young man with glasses sips hot milk tea while glowing amber liquid flows smoothly down the translucent esophagus into his stomach and soft warm steam rises from the glass."
+        },
+        {
+          "beat_id": "scene_01b",
+          "seed_plate": "environments/ep01_chai_vs_iron/env_stomach_lounge.jpg",
+          "zoom": 1.08,
+          "prompt": "Subtle 3D camera push-in inside the glowing coral Stomach Lounge toward the round frosted portal and taut brown velvet rope while warm golden ambient dust motes drift gently."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "slurp",
+          "at_sec": 0.2
+        },
+        {
+          "id": "whip_whoosh",
+          "at_sec": 3.0
+        },
+        {
+          "id": "brass_sting",
+          "at_sec": 3.5
+        }
+      ],
+      "badge": {
+        "hi": "CHAI vs. IRON",
+        "en": "CHAI vs. IRON"
+      },
+      "dialogue": [
+        {
+          "line_id": "s1_l1",
+          "speaker": "chai",
+          "emotion": "cocky_tapori",
+          "hi": {
+            "caption_text": "Lunch khatam hua nahi, apun ne full swag entry maar li! Apun ke aage sab fika hai, boss!",
+            "tts_text": "लंच खत्म हुआ नहीं, अपुन ने फुल स्वैग एंट्री मार ली! अपुन के आगे सब फीका है, बॉस!"
+          },
+          "en": {
+            "caption_text": "Lunch isn't even over, I crashed the party! Sorry bro, nobody outshines the king!",
+            "tts_text": "Lunch isn't even over, I crashed the party! Sorry bro, nobody outshines the king!"
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_02",
+      "title": "The Absorption Gate",
+      "approx_time_range": "0:05-0:13",
+      "environment_plates": [
+        "environments/ep01_chai_vs_iron/env_stomach_lounge.jpg"
+      ],
+      "frame_check_ref": "episodes/ep01_chai_vs_iron/frame_checks/scene2_o2_bounce.jpg",
+      "camera": "Side-angled two-shot on open Stomach Lounge floor keeping Iron and Chai clearly separated; cut to punch-in for Chai's comeback.",
+      "action": "Iron strains holding the glowing steel-and-glass O2 crate (universal symbol, no English text). Chai leans smugly on the brass stanchion flicking the dark-brown braided Tannin velvet rope — boing! — bouncing Iron back intact and unharmed.",
+      "science_note": "Depict slowing/reducing non-heme iron entry, NOT destroying iron.",
+      "beats": [
+        {
+          "beat_id": "scene_02a",
+          "seed_plate": "episodes/ep01_chai_vs_iron/frame_checks/scene2_o2_bounce.jpg",
+          "zoom": 1.0,
+          "prompt": "Subtle grounded 3D animation, locked static camera. Iron plants both metallic boots firmly on the floor while straining forward with an annoyed frown, holding the glowing O2 crate upright against his chest without lifting or flipping it. Chai leans casually against the brass post with a relaxed cocky smirk and gentle rising steam. Brown velvet rope stays taut between both brass posts."
+        },
+        {
+          "beat_id": "scene_02b",
+          "seed_plate": "episodes/ep01_chai_vs_iron/frame_checks/scene2_o2_bounce.jpg",
+          "zoom": 1.12,
+          "prompt": "Subtle grounded 3D animation, locked static camera. Chai stays leaning smugly against the brass post with a wide cheeky smirk, nodding teasingly with one relaxed hand gesture while warm steam rises from his glass. Iron stands grounded on the left glaring impatiently while hugging the upright O2 crate. Velvet rope remains steady and taut."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "boing",
+          "at_offset_sec": 0.4
+        },
+        {
+          "id": "rope_snap",
+          "at_offset_sec": 0.9
+        }
+      ],
+      "badge": {
+        "hi": "Non-Heme Iron Slow Ho Gaya",
+        "en": "Non-Heme Iron Slowed"
+      },
+      "dialogue": [
+        {
+          "line_id": "s2_l1",
+          "speaker": "iron",
+          "emotion": "frustrated",
+          "hi": {
+            "caption_text": "Oye nautanki! Har meal pe tera hi kalesh kyun? Bhai, kaam karne de yaar!",
+            "tts_text": "ओये नौटंकी! हर मील पे तेरा ही कलेश क्यों? भाई, काम करने दे यार!"
+          },
+          "en": {
+            "caption_text": "Yo, drama king! Why the sabotage every meal? Bro, let me do my job!",
+            "tts_text": "Yo, drama king! Why the sabotage every meal? Bro, let me do my job!"
+          }
+        },
+        {
+          "line_id": "s2_l2",
+          "speaker": "chai",
+          "emotion": "teasing_smug",
+          "hi": {
+            "caption_text": "Chill maar, tin ke dabbe! Pehle side line mein lag ja!",
+            "tts_text": "चिल मार, टिन के डब्बे! पहले साइड लाइन में लग जा!"
+          },
+          "en": {
+            "caption_text": "Easy there, tin can! Back of the line, rookie!",
+            "tts_text": "Easy there, tin can! Back of the line, rookie!"
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "bridge_02_03",
+      "title": "Portal Z-Axis Dolly",
+      "approx_time_range": "0:13-0:14",
+      "environment_plates": [
+        "environments/ep01_chai_vs_iron/env_stomach_lounge.jpg",
+        "environments/ep01_chai_vs_iron/env_bloodstream_highway.jpg"
+      ],
+      "camera": "Continuous Z-axis dolly push straight through the glowing circular frosted portal from coral Stomach Lounge into crimson Bloodstream Highway. Zero dialogue.",
+      "sfx": [
+        {
+          "id": "zoom_whoosh",
+          "at_offset_sec": 0.0
+        },
+        {
+          "id": "conveyor_hum",
+          "j_cut_lead_sec": 0.3
+        }
+      ],
+      "dialogue": []
+    },
+    {
+      "scene_id": "scene_03",
+      "title": "RBC Reaction Check",
+      "approx_time_range": "0:14-0:21",
+      "environment_plates": [
+        "environments/ep01_chai_vs_iron/env_bloodstream_highway.jpg",
+        "environments/ep01_chai_vs_iron/env_stomach_lounge.jpg"
+      ],
+      "frame_check_ref": "episodes/ep01_chai_vs_iron/frame_checks/scene3_rbc_highway.jpg",
+      "camera": "Deadpan macro close-up on RBC holding clipboard by empty glowing conveyor docking slot (mouth snaps closed X when silent, bold dark worried brows), followed by a brief 0.9s silent reaction beat, then crisp framed cutback to Iron glaring at Chai.",
+      "beats": [
+        {
+          "beat_id": "scene_03a",
+          "seed_plate": "episodes/ep01_chai_vs_iron/frame_checks/scene3_rbc_highway.jpg",
+          "zoom": 1.0,
+          "prompt": "Subtle grounded 3D animation, locked static camera. The round red blood cell character stands firmly on the glowing red conveyor belt, blinking slowly with puzzled eyes and gently scratching the side of his head while keeping the wooden clipboard steady in his left hand. Soft glowing conveyor lights pulse gently."
+        },
+        {
+          "beat_id": "scene_03b",
+          "seed_plate": "episodes/ep01_chai_vs_iron/frame_checks/scene2_o2_bounce.jpg",
+          "zoom": 1.14,
+          "prompt": "Subtle grounded 3D animation, locked static camera. Iron stands firmly on both boots glaring impatiently toward Chai with deeply furrowed brows while clutching his upright glowing O2 crate. Chai leans smugly on the right by the brass post with gentle rising steam."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "record_scratch",
+          "at_offset_sec": 0.2
+        },
+        {
+          "id": "awkward_chime",
+          "at_offset_sec": 1.0
+        }
+      ],
+      "badge": {
+        "hi": "Iron ≠ RBC",
+        "en": "Iron ≠ RBC"
+      },
+      "dialogue": [
+        {
+          "line_id": "s3_l1",
+          "speaker": "rbc",
+          "emotion": "clueless_curious",
+          "hi": {
+            "caption_text": "Wait... toh Chai blood block nahi karta, bas entry slow maar deta hai?",
+            "tts_text": "वेट... तो चाय ब्लड ब्लॉक नहीं करता, बस एंट्री स्लो मार देता है?"
+          },
+          "en": {
+            "caption_text": "Wait... so Chai doesn't kill the blood, just slows entry down?",
+            "tts_text": "Wait... so Chai doesn't kill the blood, just slows entry down?"
+          }
+        },
+        {
+          "line_id": "s3_l2",
+          "speaker": "iron",
+          "emotion": "snapping_annoyed",
+          "pacing_rule": "single_breath_no_split_pause",
+          "hi": {
+            "caption_text": "Meri life mein ek hi bada kalesh hai — TU!",
+            "tts_text": "मेरी लाइफ में एक ही बड़ा कलेश है — तू!"
+          },
+          "en": {
+            "caption_text": "I only got one big problem in life — YOU!",
+            "tts_text": "I only got one big problem in life — YOU!"
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_04",
+      "title": "Vitamin C Hero Entry",
+      "approx_time_range": "0:21-0:30",
+      "environment_plates": [
+        "environments/ep01_chai_vs_iron/env_stomach_lounge.jpg"
+      ],
+      "frame_check_ref": "episodes/ep01_chai_vs_iron/frame_checks/scene4_rope_snap.jpg",
+      "camera": "Slow-mo Bollywood wind burst wide-medium shot -> dynamic 3-point hero landing with Vitamin C staged slightly RIGHT-OF-CENTER so Iron (left, Fe visible beside O2 crate) and Chai (far right, slipping sunglasses) stay completely unobstructed.",
+      "action": "Vitamin C lands with flowing green cape billowing and shoots a golden citrus spark bolt that snaps the Tannin velvet rope cleanly into two frayed halves.",
+      "beats": [
+        {
+          "beat_id": "scene_04a",
+          "seed_plate": "episodes/ep01_chai_vs_iron/frame_checks/scene4_rope_snap.jpg",
+          "zoom": 1.0,
+          "prompt": "Dynamic grounded 3D animation, locked static camera. The bright yellow Vitamin C lemon superhero stays firmly planted in a heroic three-point crouch with green cape billowing in the wind, shooting a bright golden citrus spark bolt that snaps the brown velvet rope cleanly. Iron cheers on the left beside his O2 crate."
+        },
+        {
+          "beat_id": "scene_04b",
+          "seed_plate": "episodes/ep01_chai_vs_iron/frame_checks/scene4_rope_snap.jpg",
+          "zoom": 1.12,
+          "prompt": "Subtle grounded 3D animation, locked static camera. Chai reacts in comedic panic on the right with wide shocked eyes and raised hands while soft steam rises from his glass. Vitamin C holds his confident superhero crouch with green cape fluttering and golden sparks fading."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "bollywood_dhol",
+          "at_offset_sec": 0.1
+        },
+        {
+          "id": "citrus_zap",
+          "at_offset_sec": 1.4
+        }
+      ],
+      "badge": {
+        "hi": "Vitamin C = Iron Booster",
+        "en": "Vitamin C = Iron Booster"
+      },
+      "dialogue": [
+        {
+          "line_id": "s4_l1",
+          "speaker": "vitamin_c",
+          "emotion": "booming_hero",
+          "hi": {
+            "caption_text": "Oye bas kar! Ab full filmy entry hogi — Vitamin C aa gaya, boss!",
+            "tts_text": "ओये बस कर! अब फुल फिल्मी एंट्री होगी — विटामिन सी आ गया, बॉस!"
+          },
+          "en": {
+            "caption_text": "Step aside! Plot twist incoming — Vitamin C just crashed the chat, boss!",
+            "tts_text": "Step aside! Plot twist incoming — Vitamin C just crashed the chat, boss!"
+          }
+        },
+        {
+          "line_id": "s4_l2",
+          "speaker": "chai",
+          "emotion": "shocked_caught",
+          "hi": {
+            "caption_text": "Abe yeh toh total cheating hai, bhai!",
+            "tts_text": "अबे ये तो टोटल चीटिंग है, भाई!"
+          },
+          "en": {
+            "caption_text": "Bro, that's straight-up cheat codes, come on!",
+            "tts_text": "Bro, that's straight-up cheat codes, come on!"
+          }
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_05",
+      "title": "Payoff & 1-Hour Clock Outro",
+      "approx_time_range": "0:30-0:39",
+      "environment_plates": [
+        "environments/ep01_chai_vs_iron/env_bloodstream_highway.jpg",
+        "environments/ep01_chai_vs_iron/env_outro_clock_12_to_1.jpg"
+      ],
+      "camera": "Tracking shot down glowing Bloodstream Highway -> cut to sunlit kitchen plate (cutting-chai glass beside blank clock highlighting strictly 12 -> 1 wedge). Crisp cut immediately after Chai's final line (NO dead air past ~0:39).",
+      "beats": [
+        {
+          "beat_id": "scene_05a",
+          "seed_plate": "environments/ep01_chai_vs_iron/env_bloodstream_highway.jpg",
+          "zoom": 1.06,
+          "prompt": "Smooth 3D tracking dolly forward down the glowing crimson Bloodstream Highway conveyor track with warm golden energy lights gliding cleanly along the circular slots."
+        },
+        {
+          "beat_id": "scene_05b",
+          "seed_plate": "environments/ep01_chai_vs_iron/env_outro_clock_12_to_1.jpg",
+          "zoom": 1.0,
+          "prompt": "Subtle cozy 3D animation, locked steady camera. Warm sunlight beams across the wooden kitchen table while delicate wispy steam curls gently up from the cutting-chai glass beside the glowing 12-to-1 wedge analog clock."
+        }
+      ],
+      "sfx": [
+        {
+          "id": "victory_ding",
+          "at_offset_sec": 0.4
+        },
+        {
+          "id": "comedy_rimshot",
+          "at_offset_sec": "end_minus_0.6"
+        }
+      ],
+      "badge": {
+        "hi": "1 Ghante Ka Gap • ICMR-NIN (Educational)",
+        "en": "1-Hr Gap • ICMR-NIN (Educational)"
+      },
+      "dialogue": [
+        {
+          "line_id": "s5_l1",
+          "speaker": "iron",
+          "emotion": "triumphant",
+          "hi": {
+            "caption_text": "Tension mat le! Chai chhodni nahi hai, bas timing tight rakhni hai!",
+            "tts_text": "टेंशन मत ले! चाय छोड़नी नहीं है, बस टाइमिंग टाइट रखनी है!"
+          },
+          "en": {
+            "caption_text": "Relax, buddy! No need to quit chai — just fix that timing game!",
+            "tts_text": "Relax, buddy! No need to quit chai — just fix that timing game!"
+          }
+        },
+        {
+          "line_id": "s5_l2",
+          "speaker": "chai",
+          "emotion": "cheeky_wave",
+          "hi": {
+            "caption_text": "Ek ghante baad full comeback hoga... tab tak bhej de doston ko!",
+            "tts_text": "एक घंटे बाद फुल कमबैक होगा... तब तक भेज दे दोस्तों को!"
+          },
+          "en": {
+            "caption_text": "Catch you in one hour, big comeback... share this with your squad!",
+            "tts_text": "Catch you in one hour, big comeback... share this with your squad!"
+          }
+        }
+      ]
+    }
+  ]
+}

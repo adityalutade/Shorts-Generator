@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "soundFile": "/home/antigravity/adityalutade/Shorts-Generator/pipeline_v6_bollywood/audio/clips/line_05_scene_04_vitamin_c.wav",
+    "duration": 6.58
+  },
+  "mouthCues": [
+    { "start": 0.00, "end": 0.03, "value": "A" },
+    { "start": 0.03, "end": 0.23, "value": "C" },
+    { "start": 0.23, "end": 0.44, "value": "B" },
+    { "start": 0.44, "end": 1.38, "value": "X" },
+    { "start": 1.38, "end": 1.46, "value": "D" },
+    { "start": 1.46, "end": 1.54, "value": "A" },
+    { "start": 1.54, "end": 1.83, "value": "B" },
+    { "start": 1.83, "end": 1.90, "value": "F" },
+    { "start": 1.90, "end": 2.18, "value": "B" },
+    { "start": 2.18, "end": 2.25, "value": "C" },
+    { "start": 2.25, "end": 2.53, "value": "B" },
+    { "start": 2.53, "end": 2.60, "value": "F" },
+    { "start": 2.60, "end": 2.95, "value": "B" },
+    { "start": 2.95, "end": 3.90, "value": "X" },
+    { "start": 3.90, "end": 3.95, "value": "B" },
+    { "start": 3.95, "end": 3.99, "value": "G" },
+    { "start": 3.99, "end": 4.06, "value": "C" },
+    { "start": 4.06, "end": 4.13, "value": "B" },
+    { "start": 4.13, "end": 4.27, "value": "D" },
+    { "start": 4.27, "end": 4.34, "value": "C" },
+    { "start": 4.34, "end": 4.42, "value": "A" },
+    { "start": 4.42, "end": 4.49, "value": "C" },
+    { "start": 4.49, "end": 4.97, "value": "B" },
+    { "start": 4.97, "end": 5.11, "value": "C" },
+    { "start": 5.11, "end": 5.39, "value": "B" },
+    { "start": 5.39, "end": 5.46, "value": "E" },
+    { "start": 5.46, "end": 5.67, "value": "C" },
+    { "start": 5.67, "end": 6.01, "value": "B" },
+    { "start": 6.01, "end": 6.09, "value": "A" },
+    { "start": 6.09, "end": 6.34, "value": "D" },
+    { "start": 6.34, "end": 6.39, "value": "C" },
+    { "start": 6.39, "end": 6.57, "value": "B" },
+    { "start": 6.57, "end": 6.58, "value": "X" }
+  ]
+}

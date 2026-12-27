@@ -1,0 +1,10 @@
+{
+  "name": "pipeline-v7-comedy",
+  "version": "7.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "bundle": "remotion bundle src/index.ts --out-dir=.remotion-bundle"
+  }
+}

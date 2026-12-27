@@ -1,0 +1,1189 @@
+{
+  "version": 6,
+  "provider": "gemini",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "total_duration": 42.0,
+  "total_frames": 1260,
+  "characters": {
+    "narrator": {
+      "name": "NARRATOR",
+      "color": "#FFD43B",
+      "bg": "rgba(15, 23, 42, 0.90)",
+      "gemini_voice": "Orus",
+      "elevenlabs_voice_id": "pNInz6obpgDQGcFmaJgB",
+      "sarvam_speaker": "abhilash",
+      "acting_prompt": "Conversational, clear, educational, confident Indian Hinglish science narrator, warm and natural"
+    },
+    "nimbu": {
+      "name": "NIMBU",
+      "color": "#FFD43B",
+      "bg": "rgba(113, 63, 18, 0.90)",
+      "gemini_voice": "Zephyr",
+      "elevenlabs_voice_id": "21m00Tcm4TlvDq8ikWAM",
+      "sarvam_speaker": "anushka",
+      "acting_prompt": "Bright, energetic, playful female sidekick, heroic and upbeat"
+    },
+    "iron": {
+      "name": "IRON",
+      "color": "#38BDF8",
+      "bg": "rgba(12, 74, 110, 0.90)",
+      "gemini_voice": "Puck",
+      "elevenlabs_voice_id": "TxGEqnHWrfWFTfGW9XjX",
+      "sarvam_speaker": "karun",
+      "acting_prompt": "Stressed, fast-talking, slightly panicked, high-energy cartoon superhero"
+    },
+    "rbc": {
+      "name": "RBC",
+      "color": "#FB7185",
+      "bg": "rgba(136, 19, 55, 0.90)",
+      "gemini_voice": "Aoede",
+      "elevenlabs_voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "sarvam_speaker": "meera",
+      "acting_prompt": "Cheerful, diligent, team-player courier energy, crisp and warm"
+    },
+    "chai": {
+      "name": "CHAI",
+      "color": "#F59E0B",
+      "bg": "rgba(120, 53, 15, 0.90)",
+      "gemini_voice": "Algenib",
+      "elevenlabs_voice_id": "pNInz6obpgDQGcFmaJgB",
+      "sarvam_speaker": "abhilash",
+      "acting_prompt": "Cocky, amused, street-smart Mumbai/Delhi bouncer energy, slight smirk in voice, punchy delivery"
+    }
+  },
+  "beats": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 4.2713
+    },
+    {
+      "id": 2,
+      "start": 4.2713,
+      "end": 11.0
+    },
+    {
+      "id": 3,
+      "start": 11.0,
+      "end": 17.0
+    },
+    {
+      "id": 4,
+      "start": 17.0,
+      "end": 24.2
+    },
+    {
+      "id": 5,
+      "start": 24.2,
+      "end": 30.2485
+    },
+    {
+      "id": 6,
+      "start": 30.2485,
+      "end": 36.447
+    },
+    {
+      "id": 7,
+      "start": 36.447,
+      "end": 42.0
+    }
+  ],
+  "vo_segments": [
+    {
+      "idx": 0,
+      "line_id": "scene_01_narrator",
+      "beat": 1,
+      "char": "narrator",
+      "wav": "audio/clips/scene_01_narrator.wav",
+      "start": 0.16,
+      "end": 4.0213,
+      "duration": 3.8613,
+      "caption_text": "Khaane ke saath chai? Isse plant-based iron ka absorption kam ho sakta hai!"
+    },
+    {
+      "idx": 1,
+      "line_id": "scene_02_chai",
+      "beat": 2,
+      "char": "chai",
+      "wav": "audio/clips/scene_02_chai.wav",
+      "start": 4.4313,
+      "end": 10.4008,
+      "duration": 5.9695,
+      "caption_text": "Chai ke polyphenols, jinmein tannins bhi hote hain, intestine mein non-heme iron se bind kar sakte hain."
+    },
+    {
+      "idx": 2,
+      "line_id": "scene_03_iron",
+      "beat": 3,
+      "char": "iron",
+      "wav": "audio/clips/scene_03_iron.wav",
+      "start": 11.16,
+      "end": 15.5055,
+      "duration": 4.3455,
+      "caption_text": "Yeh iron dal, chana, rajma, beans aur leafy greens jaise foods mein milta hai."
+    },
+    {
+      "idx": 3,
+      "line_id": "scene_04_narrator",
+      "beat": 4,
+      "char": "narrator",
+      "wav": "audio/clips/scene_04_narrator.wav",
+      "start": 17.16,
+      "end": 23.8773,
+      "duration": 6.7173,
+      "caption_text": "Iron absorb hota hai small intestine ke shuruati hisson mein. Chai bloodstream ko slow ya red blood cells ko block nahi karti."
+    },
+    {
+      "idx": 4,
+      "line_id": "scene_05_nimbu",
+      "beat": 5,
+      "char": "nimbu",
+      "wav": "audio/clips/scene_05_nimbu.wav",
+      "start": 24.36,
+      "end": 29.9985,
+      "duration": 5.6385,
+      "caption_text": "Meal ke saath amla, amrood, nimbu ya santra jaise Vitamin C foods non-heme iron absorption improve karte hain."
+    },
+    {
+      "idx": 5,
+      "line_id": "scene_06_narrator",
+      "beat": 6,
+      "char": "narrator",
+      "wav": "audio/clips/scene_06_narrator.wav",
+      "start": 30.4085,
+      "end": 36.197,
+      "duration": 5.7885,
+      "caption_text": "Agar iron ki kami hai ya risk hai, chai ko iron-rich meal se alag rakhein. Lagbhag ek ghante ka gap madad kar sakta hai."
+    },
+    {
+      "idx": 6,
+      "line_id": "scene_07_narrator",
+      "beat": 7,
+      "char": "narrator",
+      "wav": "audio/clips/scene_07_narrator.wav",
+      "start": 36.607,
+      "end": 40.4302,
+      "duration": 3.8232,
+      "caption_text": "Har kisi ko chai chhodne ki zaroorat nahi. Bas timing ka dhyan rakhein!"
+    }
+  ],
+  "speaker_windows": [
+    {
+      "char": "narrator",
+      "start": 0.16,
+      "end": 4.0213,
+      "beat": 1
+    },
+    {
+      "char": "chai",
+      "start": 4.4313,
+      "end": 10.4008,
+      "beat": 2
+    },
+    {
+      "char": "iron",
+      "start": 11.16,
+      "end": 15.5055,
+      "beat": 3
+    },
+    {
+      "char": "narrator",
+      "start": 17.16,
+      "end": 23.8773,
+      "beat": 4
+    },
+    {
+      "char": "nimbu",
+      "start": 24.36,
+      "end": 29.9985,
+      "beat": 5
+    },
+    {
+      "char": "narrator",
+      "start": 30.4085,
+      "end": 36.197,
+      "beat": 6
+    },
+    {
+      "char": "narrator",
+      "start": 36.607,
+      "end": 40.4302,
+      "beat": 7
+    }
+  ],
+  "captions": [
+    {
+      "char": "narrator",
+      "start": 0.16,
+      "end": 1.239,
+      "words": [
+        {
+          "text": "Khaane",
+          "start": 0.16,
+          "end": 0.5461,
+          "color": null
+        },
+        {
+          "text": "ke",
+          "start": 0.5461,
+          "end": 0.6748,
+          "color": null
+        },
+        {
+          "text": "saath",
+          "start": 0.6748,
+          "end": 0.9966,
+          "color": null
+        },
+        {
+          "text": "chai?",
+          "start": 0.9966,
+          "end": 1.254,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 1.254,
+      "end": 2.5261,
+      "words": [
+        {
+          "text": "Isse",
+          "start": 1.254,
+          "end": 1.5115,
+          "color": null
+        },
+        {
+          "text": "plant-based",
+          "start": 1.5115,
+          "end": 2.155,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "iron",
+          "start": 2.155,
+          "end": 2.4124,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ka",
+          "start": 2.4124,
+          "end": 2.5411,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 2.5411,
+      "end": 3.8132,
+      "words": [
+        {
+          "text": "absorption",
+          "start": 2.5411,
+          "end": 3.1847,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "kam",
+          "start": 3.1847,
+          "end": 3.3777,
+          "color": null
+        },
+        {
+          "text": "ho",
+          "start": 3.3777,
+          "end": 3.5065,
+          "color": null
+        },
+        {
+          "text": "sakta",
+          "start": 3.5065,
+          "end": 3.8282,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 3.8282,
+      "end": 4.1613,
+      "words": [
+        {
+          "text": "hai!",
+          "start": 3.8282,
+          "end": 4.0213,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 4.4313,
+      "end": 6.1219,
+      "words": [
+        {
+          "text": "Chai",
+          "start": 4.4313,
+          "end": 4.7156,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ke",
+          "start": 4.7156,
+          "end": 4.8577,
+          "color": null
+        },
+        {
+          "text": "polyphenols,",
+          "start": 4.8577,
+          "end": 5.6394,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "jinmein",
+          "start": 5.6394,
+          "end": 6.1369,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 6.1369,
+      "end": 7.4011,
+      "words": [
+        {
+          "text": "tannins",
+          "start": 6.1369,
+          "end": 6.6343,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "bhi",
+          "start": 6.6343,
+          "end": 6.8475,
+          "color": null
+        },
+        {
+          "text": "hote",
+          "start": 6.8475,
+          "end": 7.1318,
+          "color": null
+        },
+        {
+          "text": "hain,",
+          "start": 7.1318,
+          "end": 7.4161,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 7.4161,
+      "end": 9.1066,
+      "words": [
+        {
+          "text": "intestine",
+          "start": 7.4161,
+          "end": 8.0556,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "mein",
+          "start": 8.0556,
+          "end": 8.3399,
+          "color": null
+        },
+        {
+          "text": "non-heme",
+          "start": 8.3399,
+          "end": 8.8374,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "iron",
+          "start": 8.8374,
+          "end": 9.1216,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 9.1216,
+      "end": 10.1015,
+      "words": [
+        {
+          "text": "se",
+          "start": 9.1216,
+          "end": 9.2638,
+          "color": null
+        },
+        {
+          "text": "bind",
+          "start": 9.2638,
+          "end": 9.548,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "kar",
+          "start": 9.548,
+          "end": 9.7612,
+          "color": null
+        },
+        {
+          "text": "sakte",
+          "start": 9.7612,
+          "end": 10.1165,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "chai",
+      "start": 10.1165,
+      "end": 10.5408,
+      "words": [
+        {
+          "text": "hain.",
+          "start": 10.1165,
+          "end": 10.4008,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 11.16,
+      "end": 12.2136,
+      "words": [
+        {
+          "text": "Yeh",
+          "start": 11.16,
+          "end": 11.3737,
+          "color": null
+        },
+        {
+          "text": "iron",
+          "start": 11.3737,
+          "end": 11.6587,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "dal,",
+          "start": 11.6587,
+          "end": 11.8724,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "chana,",
+          "start": 11.8724,
+          "end": 12.2286,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 12.2286,
+      "end": 13.4958,
+      "words": [
+        {
+          "text": "rajma,",
+          "start": 12.2286,
+          "end": 12.5848,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "beans",
+          "start": 12.5848,
+          "end": 12.9409,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "aur",
+          "start": 12.9409,
+          "end": 13.1547,
+          "color": null
+        },
+        {
+          "text": "leafy",
+          "start": 13.1547,
+          "end": 13.5108,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 13.5108,
+      "end": 14.9206,
+      "words": [
+        {
+          "text": "greens",
+          "start": 13.5108,
+          "end": 13.9383,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "jaise",
+          "start": 13.9383,
+          "end": 14.2945,
+          "color": null
+        },
+        {
+          "text": "foods",
+          "start": 14.2945,
+          "end": 14.6506,
+          "color": null
+        },
+        {
+          "text": "mein",
+          "start": 14.6506,
+          "end": 14.9356,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "iron",
+      "start": 14.9356,
+      "end": 15.6455,
+      "words": [
+        {
+          "text": "milta",
+          "start": 14.9356,
+          "end": 15.2918,
+          "color": null
+        },
+        {
+          "text": "hai.",
+          "start": 15.2918,
+          "end": 15.5055,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 17.16,
+      "end": 18.2537,
+      "words": [
+        {
+          "text": "Iron",
+          "start": 17.16,
+          "end": 17.4209,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "absorb",
+          "start": 17.4209,
+          "end": 17.8122,
+          "color": null
+        },
+        {
+          "text": "hota",
+          "start": 17.8122,
+          "end": 18.073,
+          "color": null
+        },
+        {
+          "text": "hai",
+          "start": 18.073,
+          "end": 18.2687,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 18.2687,
+      "end": 19.8189,
+      "words": [
+        {
+          "text": "small",
+          "start": 18.2687,
+          "end": 18.5948,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "intestine",
+          "start": 18.5948,
+          "end": 19.1817,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ke",
+          "start": 19.1817,
+          "end": 19.3121,
+          "color": null
+        },
+        {
+          "text": "shuruati",
+          "start": 19.3121,
+          "end": 19.8339,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 19.8339,
+      "end": 20.471,
+      "words": [
+        {
+          "text": "hisson",
+          "start": 19.8339,
+          "end": 20.2252,
+          "color": null
+        },
+        {
+          "text": "mein.",
+          "start": 20.2252,
+          "end": 20.486,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 20.486,
+      "end": 21.8406,
+      "words": [
+        {
+          "text": "Chai",
+          "start": 20.486,
+          "end": 20.7469,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "bloodstream",
+          "start": 20.7469,
+          "end": 21.4643,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ko",
+          "start": 21.4643,
+          "end": 21.5947,
+          "color": null
+        },
+        {
+          "text": "slow",
+          "start": 21.5947,
+          "end": 21.8556,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 21.8556,
+      "end": 22.8188,
+      "words": [
+        {
+          "text": "ya",
+          "start": 21.8556,
+          "end": 21.986,
+          "color": null
+        },
+        {
+          "text": "red",
+          "start": 21.986,
+          "end": 22.1817,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "blood",
+          "start": 22.1817,
+          "end": 22.5078,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "cells",
+          "start": 22.5078,
+          "end": 22.8338,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 22.8338,
+      "end": 24.0173,
+      "words": [
+        {
+          "text": "ko",
+          "start": 22.8338,
+          "end": 22.9643,
+          "color": null
+        },
+        {
+          "text": "block",
+          "start": 22.9643,
+          "end": 23.2904,
+          "color": null
+        },
+        {
+          "text": "nahi",
+          "start": 23.2904,
+          "end": 23.5512,
+          "color": null
+        },
+        {
+          "text": "karti.",
+          "start": 23.5512,
+          "end": 23.8773,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 24.36,
+      "end": 25.2847,
+      "words": [
+        {
+          "text": "Meal",
+          "start": 24.36,
+          "end": 24.6106,
+          "color": null
+        },
+        {
+          "text": "ke",
+          "start": 24.6106,
+          "end": 24.7359,
+          "color": null
+        },
+        {
+          "text": "saath",
+          "start": 24.7359,
+          "end": 25.0491,
+          "color": null
+        },
+        {
+          "text": "amla,",
+          "start": 25.0491,
+          "end": 25.2997,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 25.2997,
+      "end": 26.4751,
+      "words": [
+        {
+          "text": "amrood,",
+          "start": 25.2997,
+          "end": 25.6756,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "nimbu",
+          "start": 25.6756,
+          "end": 25.9889,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ya",
+          "start": 25.9889,
+          "end": 26.1142,
+          "color": null
+        },
+        {
+          "text": "santra",
+          "start": 26.1142,
+          "end": 26.4901,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 26.4901,
+      "end": 27.6654,
+      "words": [
+        {
+          "text": "jaise",
+          "start": 26.4901,
+          "end": 26.8033,
+          "color": null
+        },
+        {
+          "text": "Vitamin",
+          "start": 26.8033,
+          "end": 27.2419,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "C",
+          "start": 27.2419,
+          "end": 27.3672,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "foods",
+          "start": 27.3672,
+          "end": 27.6804,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 27.6804,
+      "end": 29.4196,
+      "words": [
+        {
+          "text": "non-heme",
+          "start": 27.6804,
+          "end": 28.119,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "iron",
+          "start": 28.119,
+          "end": 28.3696,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "absorption",
+          "start": 28.3696,
+          "end": 28.9961,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "improve",
+          "start": 28.9961,
+          "end": 29.4346,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "nimbu",
+      "start": 29.4346,
+      "end": 30.1385,
+      "words": [
+        {
+          "text": "karte",
+          "start": 29.4346,
+          "end": 29.7479,
+          "color": null
+        },
+        {
+          "text": "hain.",
+          "start": 29.7479,
+          "end": 29.9985,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 30.4085,
+      "end": 31.2649,
+      "words": [
+        {
+          "text": "Agar",
+          "start": 30.4085,
+          "end": 30.6575,
+          "color": null
+        },
+        {
+          "text": "iron",
+          "start": 30.6575,
+          "end": 30.9064,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ki",
+          "start": 30.9064,
+          "end": 31.0309,
+          "color": null
+        },
+        {
+          "text": "kami",
+          "start": 31.0309,
+          "end": 31.2799,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 31.2799,
+      "end": 32.0118,
+      "words": [
+        {
+          "text": "hai",
+          "start": 31.2799,
+          "end": 31.4666,
+          "color": null
+        },
+        {
+          "text": "ya",
+          "start": 31.4666,
+          "end": 31.5911,
+          "color": null
+        },
+        {
+          "text": "risk",
+          "start": 31.5911,
+          "end": 31.8401,
+          "color": null
+        },
+        {
+          "text": "hai,",
+          "start": 31.8401,
+          "end": 32.0268,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 32.0268,
+      "end": 33.1321,
+      "words": [
+        {
+          "text": "chai",
+          "start": 32.0268,
+          "end": 32.2758,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ko",
+          "start": 32.2758,
+          "end": 32.4002,
+          "color": null
+        },
+        {
+          "text": "iron-rich",
+          "start": 32.4002,
+          "end": 32.8982,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "meal",
+          "start": 32.8982,
+          "end": 33.1471,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 33.1471,
+      "end": 33.9413,
+      "words": [
+        {
+          "text": "se",
+          "start": 33.1471,
+          "end": 33.2716,
+          "color": null
+        },
+        {
+          "text": "alag",
+          "start": 33.2716,
+          "end": 33.5206,
+          "color": null
+        },
+        {
+          "text": "rakhein.",
+          "start": 33.5206,
+          "end": 33.9563,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 33.9563,
+      "end": 34.9994,
+      "words": [
+        {
+          "text": "Lagbhag",
+          "start": 33.9563,
+          "end": 34.392,
+          "color": null
+        },
+        {
+          "text": "ek",
+          "start": 34.392,
+          "end": 34.5165,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ghante",
+          "start": 34.5165,
+          "end": 34.8899,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ka",
+          "start": 34.8899,
+          "end": 35.0144,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 35.0144,
+      "end": 35.9953,
+      "words": [
+        {
+          "text": "gap",
+          "start": 35.0144,
+          "end": 35.2011,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "madad",
+          "start": 35.2011,
+          "end": 35.5123,
+          "color": null
+        },
+        {
+          "text": "kar",
+          "start": 35.5123,
+          "end": 35.6991,
+          "color": null
+        },
+        {
+          "text": "sakta",
+          "start": 35.6991,
+          "end": 36.0103,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 36.0103,
+      "end": 36.337,
+      "words": [
+        {
+          "text": "hai.",
+          "start": 36.0103,
+          "end": 36.197,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 36.607,
+      "end": 37.464,
+      "words": [
+        {
+          "text": "Har",
+          "start": 36.607,
+          "end": 36.8082,
+          "color": null
+        },
+        {
+          "text": "kisi",
+          "start": 36.8082,
+          "end": 37.0765,
+          "color": null
+        },
+        {
+          "text": "ko",
+          "start": 37.0765,
+          "end": 37.2107,
+          "color": null
+        },
+        {
+          "text": "chai",
+          "start": 37.2107,
+          "end": 37.479,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 37.479,
+      "end": 38.8725,
+      "words": [
+        {
+          "text": "chhodne",
+          "start": 37.479,
+          "end": 37.9485,
+          "color": null
+        },
+        {
+          "text": "ki",
+          "start": 37.9485,
+          "end": 38.0826,
+          "color": null
+        },
+        {
+          "text": "zaroorat",
+          "start": 38.0826,
+          "end": 38.6192,
+          "color": null
+        },
+        {
+          "text": "nahi.",
+          "start": 38.6192,
+          "end": 38.8875,
+          "color": null
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 38.8875,
+      "end": 39.9457,
+      "words": [
+        {
+          "text": "Bas",
+          "start": 38.8875,
+          "end": 39.0887,
+          "color": null
+        },
+        {
+          "text": "timing",
+          "start": 39.0887,
+          "end": 39.4912,
+          "color": "#FFD43B"
+        },
+        {
+          "text": "ka",
+          "start": 39.4912,
+          "end": 39.6253,
+          "color": null
+        },
+        {
+          "text": "dhyan",
+          "start": 39.6253,
+          "end": 39.9607,
+          "color": "#FFD43B"
+        }
+      ]
+    },
+    {
+      "char": "narrator",
+      "start": 39.9607,
+      "end": 40.4302,
+      "words": [
+        {
+          "text": "rakhein!",
+          "start": 39.9607,
+          "end": 40.4302,
+          "color": null
+        }
+      ]
+    }
+  ]
+}
